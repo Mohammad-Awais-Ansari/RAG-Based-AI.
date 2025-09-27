@@ -1,0 +1,11 @@
+I'd be happy to help you with your Sigma web development course.
+
+It looks like you have a few videos planned for your course so far. Let me summarize what we know:
+
+You've got two videos on "Heading, Paragraphs and Links" (Video 3), where you'll cover inline CSS at some point during the video. If you're looking to learn more about inline CSS, I'd recommend checking out Video 3.
+
+On the other hand, it seems like there's a bit of overlap with another topic - SEO and Core Web Vitals in HTML (Video 5). You'll be covering this topic alongside inline elements, which will give you a good understanding of how to optimize your web pages. If you're interested in learning about SEO and Core Web Vitals, I'd suggest watching Video 5.
+
+Finally, there's also a video on "Inline & Block Elements in HTML" (Video 7), where you'll be diving into the world of inline and block elements. This should give you a solid foundation for understanding how to structure your web pages effectively.
+
+Which topic would you like me to expand upon?

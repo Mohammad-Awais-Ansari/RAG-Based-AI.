@@ -1,0 +1,2630 @@
+{
+    "chunks": [
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 0.0,
+            "end": 3.0,
+            "text": " Guys, we talked about Selectors in CSS and we said that"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 3.0,
+            "end": 8.700000000000001,
+            "text": " Selectors are used to select any element which is going to be applied on it."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 8.700000000000001,
+            "end": 14.3,
+            "text": " Now, how can we apply style on any type of element and how can we select those elements?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 14.3,
+            "end": 20.0,
+            "text": " For example, Element with an ID, Element with a class, we can target the element by its name."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 20.0,
+            "end": 25.8,
+            "text": " And we can also decide that if a particular type of element is applied in a particular type of element,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 25.8,
+            "end": 27.2,
+            "text": " then it is applied."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 27.2,
+            "end": 32.4,
+            "text": " I will explain the rules of applying this styling in this video and explain the Selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 32.4,
+            "end": 36.0,
+            "text": " It's fun to write a Sigma patch in the comment section of this course."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 36.0,
+            "end": 38.9,
+            "text": " We have to maintain the high energy throughout the course."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 38.9,
+            "end": 44.0,
+            "text": " I want to give you a heads up because this video is a very important video of CSS."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 44.0,
+            "end": 45.6,
+            "text": " So, increase your excitement."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 45.6,
+            "end": 47.0,
+            "text": " Let's go in the computer screen."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 47.0,
+            "end": 48.5,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 48.5,
+            "end": 59.0,
+            "text": " Alright guys, I have come to my computer screen."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 59.0,
+            "end": 62.7,
+            "text": " The first thing I am going to do is to make a video of 17."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 62.7,
+            "end": 67.7,
+            "text": " And I will say that video 17 is one of the most important videos of CSS."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 67.7,
+            "end": 72.7,
+            "text": " Because if you understand how to selectors work, then your work will be very easy."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 72.7,
+            "end": 78.1,
+            "text": " So, I will make a video 17 from the name, index.html here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 78.3,
+            "end": 82.89999999999999,
+            "text": " And I am going to use the internal CSS style sheet."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 82.89999999999999,
+            "end": 86.89999999999999,
+            "text": " So that you can see how I am doing it."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 86.89999999999999,
+            "end": 88.89999999999999,
+            "text": " And here I will do a lot of things."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 88.89999999999999,
+            "end": 93.89999999999999,
+            "text": " I will turn on the word wrap, turn on the screencast mode so that you can know whatever button I press."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 93.89999999999999,
+            "end": 97.3,
+            "text": " And I will write CSS Selectors here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 97.3,
+            "end": 98.89999999999999,
+            "text": " And I will make a div here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 98.89999999999999,
+            "end": 100.89999999999999,
+            "text": " And I made a div here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 100.89999999999999,
+            "end": 102.89999999999999,
+            "text": " I am a div here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 102.89999999999999,
+            "end": 107.1,
+            "text": " Guys, if you haven't accessed yet, do check out the Sigma web development playlist."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 107.1,
+            "end": 109.1,
+            "text": " And the source code is getting updated."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 109.1,
+            "end": 112.1,
+            "text": " So, you should not be tensed about that."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 112.1,
+            "end": 115.1,
+            "text": " Now, what I am going to do here is a very simple thing."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 115.1,
+            "end": 117.1,
+            "text": " I will preview it first."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 117.1,
+            "end": 120.1,
+            "text": " And I want to red the background of this div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 120.1,
+            "end": 123.1,
+            "text": " Now, why do you want to red the background of this div?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 123.1,
+            "end": 125.1,
+            "text": " Because I want to see how much space this div is taking."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 125.1,
+            "end": 127.1,
+            "text": " That's why I want to red it."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 127.1,
+            "end": 129.1,
+            "text": " So, I want to red it."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 129.1,
+            "end": 132.1,
+            "text": " So, I will give the background of this div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 132.1,
+            "end": 135.1,
+            "text": " So, I will tell the div to tag a style tag."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 135.1,
+            "end": 142.1,
+            "text": " I will tell you that the background of the div is red."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 142.1,
+            "end": 144.1,
+            "text": " Now, this is our property."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 144.1,
+            "end": 146.1,
+            "text": " This is the value."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 146.1,
+            "end": 148.1,
+            "text": " I will tell you about other properties and values."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 148.1,
+            "end": 151.1,
+            "text": " But for now, you can understand that this is the property and this is the value."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 151.1,
+            "end": 155.1,
+            "text": " So, what I did here is Element Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 155.1,
+            "end": 158.1,
+            "text": " So, I will write Element Selector here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 158.1,
+            "end": 160.1,
+            "text": " And I will comment on it."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 160.1,
+            "end": 162.1,
+            "text": " In this, the comments are written like this."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 162.1,
+            "end": 164.1,
+            "text": " Here, forward slash star."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 164.1,
+            "end": 166.1,
+            "text": " Whatever we write in the star forward slash,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 166.1,
+            "end": 168.1,
+            "text": " those are the comments in CSS."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 168.1,
+            "end": 170.1,
+            "text": " So, I added a CSS comment that this is Element Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 170.1,
+            "end": 171.1,
+            "text": " You will see here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 171.1,
+            "end": 173.1,
+            "text": " So, the background is red."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 173.1,
+            "end": 175.1,
+            "text": " This was our Element Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 175.1,
+            "end": 177.1,
+            "text": " This was the basic Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 177.1,
+            "end": 179.1,
+            "text": " Now, Element Selector, which I have made here,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 179.1,
+            "end": 181.1,
+            "text": " is called Drop X."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 181.1,
+            "end": 183.1,
+            "text": " The drop X is that I add another div here in the moment."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 183.1,
+            "end": 185.1,
+            "text": " So, what will happen?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 185.1,
+            "end": 187.1,
+            "text": " This div's background will also be red."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 187.1,
+            "end": 190.1,
+            "text": " So, if you don't want this div's background to be red,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 190.1,
+            "end": 192.1,
+            "text": " then what will you do?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 192.1,
+            "end": 195.1,
+            "text": " Definitely, you will use any other type of Selector here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 195.1,
+            "end": 197.1,
+            "text": " And you will use any specific Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 197.1,
+            "end": 199.1,
+            "text": " So, I can say that do one thing."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 199.1,
+            "end": 201.1,
+            "text": " Where the class is red, just red that div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 201.1,
+            "end": 203.1,
+            "text": " So, I have redded the class here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 203.1,
+            "end": 205.1,
+            "text": " Now, because I have redded the class here,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 205.1,
+            "end": 207.1,
+            "text": " you will see here,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 207.1,
+            "end": 209.1,
+            "text": " if I write dot red here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 209.1,
+            "end": 211.1,
+            "text": " And this is the class."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 211.1,
+            "end": 213.1,
+            "text": " So, I will write dot red here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 213.1,
+            "end": 215.1,
+            "text": " And this is the class."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 215.1,
+            "end": 217.1,
+            "text": " So, I will write dot red here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 217.1,
+            "end": 219.1,
+            "text": " And after that, if I red the background color,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 219.1,
+            "end": 221.1,
+            "text": " after redding the dot,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 221.1,
+            "end": 223.1,
+            "text": " I will comment on this."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 223.1,
+            "end": 225.1,
+            "text": " I don't want the div to be red."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 225.1,
+            "end": 227.1,
+            "text": " So, I will show you here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 227.1,
+            "end": 229.1,
+            "text": " This div will be red only."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 229.1,
+            "end": 231.1,
+            "text": " As you can see here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 231.1,
+            "end": 233.1,
+            "text": " So, this is the class Selector I have used."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 233.1,
+            "end": 235.1,
+            "text": " So, this is our class Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 235.1,
+            "end": 237.1,
+            "text": " I will write here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 237.1,
+            "end": 239.1,
+            "text": " Class Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 239.1,
+            "end": 241.1,
+            "text": " The next Selector I am going to tell you is ID Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 241.1,
+            "end": 243.1,
+            "text": " And as soon as you listen to the ID Selector,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 243.1,
+            "end": 245.1,
+            "text": " you will guess it."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 245.1,
+            "end": 247.1,
+            "text": " Let us say, I want"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 247.1,
+            "end": 249.1,
+            "text": " the hashtag red"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 249.1,
+            "end": 251.1,
+            "text": " or let's do one thing."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 251.1,
+            "end": 253.1,
+            "text": " Let's make an ID with the name"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 253.1,
+            "end": 255.1,
+            "text": " hashtag green."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 255.1,
+            "end": 257.1,
+            "text": " And if I write background color green,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 257.1,
+            "end": 259.1,
+            "text": " wherever I will give the ID green,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 259.1,
+            "end": 261.1,
+            "text": " it will be green."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 261.1,
+            "end": 263.1,
+            "text": " Here you can see that this is our"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 263.1,
+            "end": 265.1,
+            "text": " I am another div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 265.1,
+            "end": 267.1,
+            "text": " This is not a color, it is not a background color."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 267.1,
+            "end": 269.1,
+            "text": " But as soon as I give it ID green,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 269.1,
+            "end": 271.1,
+            "text": " I will show you."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 271.1,
+            "end": 273.1,
+            "text": " This is green."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 273.1,
+            "end": 275.1,
+            "text": " As you can see, I have given"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 275.1,
+            "end": 277.1,
+            "text": " the background color green in the ID green."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 277.1,
+            "end": 279.1,
+            "text": " So, this is our ID Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 279.1,
+            "end": 281.1,
+            "text": " It was very simple."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 281.1,
+            "end": 283.1,
+            "text": " It is very simple."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 283.1,
+            "end": 285.1,
+            "text": " Let's simplify things."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 285.1,
+            "end": 287.1,
+            "text": " Now, let me tell you what is Child Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 287.1,
+            "end": 289.1,
+            "text": " And the source code"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 289.1,
+            "end": 291.1,
+            "text": " will do the same thing."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 291.1,
+            "end": 293.1,
+            "text": " So, what is Child Selector?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 293.1,
+            "end": 295.1,
+            "text": " If I want"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 295.1,
+            "end": 297.1,
+            "text": " a paragraph in a div to be blue,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 297.1,
+            "end": 299.1,
+            "text": " then I will say, the paragraph"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 299.1,
+            "end": 301.1,
+            "text": " color of the paragraph"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 301.1,
+            "end": 303.1,
+            "text": " will be blue and what will be"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 303.1,
+            "end": 305.1,
+            "text": " the background color?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 305.1,
+            "end": 307.1,
+            "text": " Let's assume that it will be brown."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 307.1,
+            "end": 309.1,
+            "text": " Let's assume that I want this."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 309.1,
+            "end": 311.1,
+            "text": " If I put a paragraph in any div,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 311.1,
+            "end": 313.1,
+            "text": " I am a"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 313.1,
+            "end": 315.1,
+            "text": " paragraph inside div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 315.1,
+            "end": 317.1,
+            "text": " So, what will happen? This selector"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 317.1,
+            "end": 319.1,
+            "text": " will be lagoon. Child Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 319.1,
+            "end": 321.1,
+            "text": " Because this is a child of div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 321.1,
+            "end": 323.1,
+            "text": " This paragraph is a child of div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 323.1,
+            "end": 325.1,
+            "text": " And I said that if any"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 325.1,
+            "end": 327.1,
+            "text": " paragraph is child of div,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 327.1,
+            "end": 329.1,
+            "text": " then what will happen?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 329.1,
+            "end": 331.1,
+            "text": " Then its background will be brown"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 331.1,
+            "end": 333.1,
+            "text": " and it will be blue."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 333.1,
+            "end": 335.1,
+            "text": " As simple as that."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 335.1,
+            "end": 337.1,
+            "text": " Now, let me show you one thing."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 337.1,
+            "end": 339.1,
+            "text": " If I wrap this in a div,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 339.1,
+            "end": 341.1,
+            "text": " I will not do the div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 341.1,
+            "end": 343.1,
+            "text": " I will put it in"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 343.1,
+            "end": 345.1,
+            "text": " the main or any other element."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 345.1,
+            "end": 347.1,
+            "text": " I will use"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 347.1,
+            "end": 349.1,
+            "text": " the article tab."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 349.1,
+            "end": 351.1,
+            "text": " So, this paragraph is not in div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 351.1,
+            "end": 353.1,
+            "text": " This paragraph is in div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 353.1,
+            "end": 355.1,
+            "text": " This paragraph is in article."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 355.1,
+            "end": 357.1,
+            "text": " This paragraph is not in div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 357.1,
+            "end": 359.1,
+            "text": " I will show you."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 359.1,
+            "end": 361.1,
+            "text": " This selector means"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 361.1,
+            "end": 363.1,
+            "text": " that if a child is directly"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 363.1,
+            "end": 365.1,
+            "text": " in div,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 365.1,
+            "end": 367.1,
+            "text": " then what will happen?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 367.1,
+            "end": 369.1,
+            "text": " This selector will be applied or not."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 369.1,
+            "end": 371.1,
+            "text": " This is not a direct child."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 371.1,
+            "end": 373.1,
+            "text": " This is an article in div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 373.1,
+            "end": 375.1,
+            "text": " Then it is in article."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 375.1,
+            "end": 377.1,
+            "text": " This is not a direct child of div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 377.1,
+            "end": 379.1,
+            "text": " But if I want"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 379.1,
+            "end": 381.1,
+            "text": " that if any paragraph is"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 381.1,
+            "end": 383.1,
+            "text": " descendant of div,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 383.1,
+            "end": 385.1,
+            "text": " then I have another way."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 385.1,
+            "end": 387.1,
+            "text": " Let me show you."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 387.1,
+            "end": 389.1,
+            "text": " I will say"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 389.1,
+            "end": 391.1,
+            "text": " I will use"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 391.1,
+            "end": 393.1,
+            "text": " descendant selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 393.1,
+            "end": 395.1,
+            "text": " What is descendant selector?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 395.1,
+            "end": 397.1,
+            "text": " We simply write"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 397.1,
+            "end": 399.1,
+            "text": " that I will write div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 399.1,
+            "end": 401.1,
+            "text": " Then I will write a space and then I will write p."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 401.1,
+            "end": 403.1,
+            "text": " I am saying that it should be in div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 403.1,
+            "end": 405.1,
+            "text": " No matter who it is"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 405.1,
+            "end": 407.1,
+            "text": " whether it is in div, article,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 407.1,
+            "end": 409.1,
+            "text": " main, footer, p."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 409.1,
+            "end": 411.1,
+            "text": " It should be in div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 411.1,
+            "end": 413.1,
+            "text": " Then it should be applied."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 413.1,
+            "end": 415.1,
+            "text": " That is, it should be descendant of div."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 415.1,
+            "end": 417.1,
+            "text": " So you see here that it is"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 417.1,
+            "end": 419.1,
+            "text": " again in div property."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 419.1,
+            "end": 421.1,
+            "text": " But when I talk about child selector,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 421.1,
+            "end": 423.1,
+            "text": " then child selector should be a direct child."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 423.1,
+            "end": 425.1,
+            "text": " Then it will be in div. I hope that you are making"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 425.1,
+            "end": 427.1,
+            "text": " sense of all this. Now there is one more universal selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 427.1,
+            "end": 429.1,
+            "text": " This means that"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 429.1,
+            "end": 431.1,
+            "text": " all the elements I want to"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 431.1,
+            "end": 433.1,
+            "text": " give margin is 0"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 433.1,
+            "end": 435.1,
+            "text": " and padding is 0."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 435.1,
+            "end": 437.1,
+            "text": " I will write p0."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 437.1,
+            "end": 439.1,
+            "text": " I can write padding 0 like this."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 439.1,
+            "end": 441.1,
+            "text": " This means that all the elements"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 441.1,
+            "end": 443.1,
+            "text": " are 0 and padding is 0."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 443.1,
+            "end": 445.1,
+            "text": " First there was margin and padding"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 445.1,
+            "end": 447.1,
+            "text": " which was giving by default"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 447.1,
+            "end": 449.1,
+            "text": " but now margin and padding is over."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 449.1,
+            "end": 451.1,
+            "text": " Like you have seen."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 451.1,
+            "end": 453.1,
+            "text": " I hope you have understood this."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 453.1,
+            "end": 455.1,
+            "text": " Now there are many other selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 455.1,
+            "end": 457.1,
+            "text": " But these are the most used selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 457.1,
+            "end": 459.1,
+            "text": " Now I will tell you"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 459.1,
+            "end": 461.1,
+            "text": " about other selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 461.1,
+            "end": 463.1,
+            "text": " But these are the ones we will develop our web."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 463.1,
+            "end": 465.1,
+            "text": " So I don't want to confuse you"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 465.1,
+            "end": 467.1,
+            "text": " more."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 467.1,
+            "end": 469.1,
+            "text": " Because of that, I can't learn"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 469.1,
+            "end": 471.1,
+            "text": " from the main selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 471.1,
+            "end": 473.1,
+            "text": " So first you should be aware of this."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 473.1,
+            "end": 475.1,
+            "text": " This is the most important."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 475.1,
+            "end": 477.1,
+            "text": " It has 95% of the web"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 477.1,
+            "end": 479.1,
+            "text": " so let's focus on these."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 479.1,
+            "end": 481.1,
+            "text": " I hope you have understood this."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 481.1,
+            "end": 483.1,
+            "text": " You have understood it in a very good way."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 483.1,
+            "end": 485.1,
+            "text": " There is one more selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 485.1,
+            "end": 487.1,
+            "text": " I will tell you more."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 487.1,
+            "end": 489.1,
+            "text": " What is its name? Seudo selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 489.1,
+            "end": 491.1,
+            "text": " Now what is this Seudo selector?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 491.1,
+            "end": 493.1,
+            "text": " I want to know that I have a link."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 493.1,
+            "end": 495.1,
+            "text": " I will write"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 495.1,
+            "end": 497.1,
+            "text": " Universal selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 497.1,
+            "end": 499.1,
+            "text": " Universal selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 499.1,
+            "end": 501.1,
+            "text": " Ok."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 501.1,
+            "end": 503.1,
+            "text": " Universal selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 503.1,
+            "end": 505.1,
+            "text": " What is this?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 505.1,
+            "end": 507.1,
+            "text": " Why is the comment not working?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 507.1,
+            "end": 509.1,
+            "text": " Now what I will do here?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 509.1,
+            "end": 511.1,
+            "text": " I will write PCudo"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 511.1,
+            "end": 513.1,
+            "text": " PCudo"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 513.1,
+            "end": 515.1,
+            "text": " Yes, I know."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 515.1,
+            "end": 517.1,
+            "text": " Don't write in the comment."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 517.1,
+            "end": 519.1,
+            "text": " PCudo is not Seudo."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 519.1,
+            "end": 521.1,
+            "text": " It is Pneumonia."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 521.1,
+            "end": 523.1,
+            "text": " I know that P is silent."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 523.1,
+            "end": 525.1,
+            "text": " So please tell me in the comment section."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 525.1,
+            "end": 527.1,
+            "text": " When I was silent,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 527.1,
+            "end": 529.1,
+            "text": " I would have left it like this."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 529.1,
+            "end": 531.1,
+            "text": " Tell me in the comment section."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 531.1,
+            "end": 533.1,
+            "text": " I will share the knowledge with you."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 533.1,
+            "end": 535.1,
+            "text": " And that is Seudo selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 535.1,
+            "end": 537.1,
+            "text": " Now I have a link."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 537.1,
+            "end": 539.1,
+            "text": " I have a link."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 539.1,
+            "end": 541.1,
+            "text": " The link of the LIN."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 541.1,
+            "end": 543.1,
+            "text": " Now I will write"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 543.1,
+            "end": 545.1,
+            "text": " Https www.google.com"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 545.1,
+            "end": 547.1,
+            "text": " And I will write"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 547.1,
+            "end": 549.1,
+            "text": " Go to Google."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 549.1,
+            "end": 551.1,
+            "text": " Go to Google."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 551.1,
+            "end": 553.1,
+            "text": " You will say that there is something new in Google."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 553.1,
+            "end": 555.1,
+            "text": " I want the color of this."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 555.1,
+            "end": 557.1,
+            "text": " Let us say"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 557.1,
+            "end": 559.1,
+            "text": " White."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 559.1,
+            "end": 561.1,
+            "text": " Yellow."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 561.1,
+            "end": 563.1,
+            "text": " I will visit it."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 563.1,
+            "end": 565.1,
+            "text": " I want A visitate."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 565.1,
+            "end": 567.1,
+            "text": " A visitate"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 567.1,
+            "end": 569.1,
+            "text": " What is the color of that?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 569.1,
+            "end": 571.1,
+            "text": " Yellow."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 571.1,
+            "end": 573.1,
+            "text": " I will yellow the color."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 573.1,
+            "end": 575.1,
+            "text": " Will it be yellow?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 575.1,
+            "end": 577.1,
+            "text": " Yes."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 577.1,
+            "end": 579.1,
+            "text": " So anchor text."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 579.1,
+            "end": 581.1,
+            "text": " I will use the color of the Seudo selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 581.1,
+            "end": 583.1,
+            "text": " After the visitate"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 583.1,
+            "end": 585.1,
+            "text": " I will use the color of the Seudo selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 585.1,
+            "end": 587.1,
+            "text": " So here you can see the color change."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 587.1,
+            "end": 589.1,
+            "text": " Now if you do a link."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 589.1,
+            "end": 591.1,
+            "text": " That is the link"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 591.1,
+            "end": 593.1,
+            "text": " which is not visited."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 593.1,
+            "end": 595.1,
+            "text": " Suppose you want the color green."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 595.1,
+            "end": 597.1,
+            "text": " So I will put any link."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 597.1,
+            "end": 599.1,
+            "text": " What will be the color of that?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 599.1,
+            "end": 601.1,
+            "text": " Suppose I go to Facebook."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 601.1,
+            "end": 603.1,
+            "text": " And"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 603.1,
+            "end": 605.1,
+            "text": " Yes Google also takes G as an example."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 605.1,
+            "end": 607.1,
+            "text": " Will it be green?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 607.1,
+            "end": 609.1,
+            "text": " No."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 609.1,
+            "end": 611.1,
+            "text": " Maybe I have already visited Facebook."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 611.1,
+            "end": 613.1,
+            "text": " Sorry. I have visited Google."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 613.1,
+            "end": 615.1,
+            "text": " I will have to write Facebook here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 615.1,
+            "end": 617.1,
+            "text": " So I will write Facebook."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 617.1,
+            "end": 619.1,
+            "text": " What will happen if I do Facebook 2?"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 619.1,
+            "end": 621.1,
+            "text": " Yes. I will do Facebook 2."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 621.1,
+            "end": 623.1,
+            "text": " I have not visited Facebook 2.com."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 623.1,
+            "end": 625.1,
+            "text": " I have actually visited Facebook 2.com."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 625.1,
+            "end": 627.1,
+            "text": " If you remember it, it is in the initial few lectures."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 627.1,
+            "end": 629.1,
+            "text": " So that is why I am showing it."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 629.1,
+            "end": 631.1,
+            "text": " Now I will tell you about two more selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 631.1,
+            "end": 633.1,
+            "text": " Link related."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 633.1,
+            "end": 635.1,
+            "text": " One is A-Active."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 635.1,
+            "end": 637.1,
+            "text": " If you type the pseudo selector,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 637.1,
+            "end": 639.1,
+            "text": " you can see the image in the suggestion."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 639.1,
+            "end": 641.1,
+            "text": " Now if I want A-Active"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 641.1,
+            "end": 643.1,
+            "text": " to be the background color red."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 643.1,
+            "end": 645.1,
+            "text": " So as soon as I click on any link,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 645.1,
+            "end": 647.1,
+            "text": " the background color will be red."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 647.1,
+            "end": 649.1,
+            "text": " So A-Active means when you click,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 649.1,
+            "end": 651.1,
+            "text": " then it will be the background color red."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 651.1,
+            "end": 653.1,
+            "text": " As soon as I click,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 653.1,
+            "end": 655.1,
+            "text": " the background color will be red."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 655.1,
+            "end": 657.1,
+            "text": " I know that ideally you do not want to use"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 657.1,
+            "end": 659.1,
+            "text": " background color red. But that is just an example."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 659.1,
+            "end": 661.1,
+            "text": " To show you how it is done,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 661.1,
+            "end": 663.1,
+            "text": " the easiest thing for me is to red the background color."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 663.1,
+            "end": 665.1,
+            "text": " Now apart from anchor tag,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 665.1,
+            "end": 667.1,
+            "text": " we have some pseudo selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 667.1,
+            "end": 669.1,
+            "text": " The answer is yes."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 669.1,
+            "end": 671.1,
+            "text": " Definitely."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 671.1,
+            "end": 673.1,
+            "text": " One is hover."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 673.1,
+            "end": 675.1,
+            "text": " If I want to hover on the anchor tag,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 675.1,
+            "end": 677.1,
+            "text": " and I want"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 677.1,
+            "end": 679.1,
+            "text": " the background color to be red."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 679.1,
+            "end": 681.1,
+            "text": " Or the background color to be yellow."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 681.1,
+            "end": 683.1,
+            "text": " If I hover,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 683.1,
+            "end": 685.1,
+            "text": " you can see that"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 685.1,
+            "end": 687.1,
+            "text": " the background color is yellow."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 687.1,
+            "end": 689.1,
+            "text": " As soon as I hover,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 689.1,
+            "end": 691.1,
+            "text": " I have written A-hover and the background color is yellow."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 691.1,
+            "end": 693.1,
+            "text": " So these are some pseudo selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 693.1,
+            "end": 695.1,
+            "text": " Now I will tell you one more pseudo selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 695.1,
+            "end": 697.1,
+            "text": " And that would be"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 697.1,
+            "end": 699.1,
+            "text": " if I want"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 699.1,
+            "end": 701.1,
+            "text": " to have a div"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 701.1,
+            "end": 703.1,
+            "text": " whose class is"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 703.1,
+            "end": 705.1,
+            "text": " Selector"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 705.1,
+            "end": 707.1,
+            "text": " and I write"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 707.1,
+            "end": 709.1,
+            "text": " Selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 709.1,
+            "end": 711.1,
+            "text": " I will name it one."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 711.1,
+            "end": 713.1,
+            "text": " You do not get confused with the selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 713.1,
+            "end": 715.1,
+            "text": " So here I will tell you about the first child"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 715.1,
+            "end": 717.1,
+            "text": " pseudo selector."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 717.1,
+            "end": 719.1,
+            "text": " Which may be a little tricky."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 719.1,
+            "end": 721.1,
+            "text": " But these are pseudo selectors."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 721.1,
+            "end": 723.1,
+            "text": " So this pseudo selector"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 723.1,
+            "end": 725.1,
+            "text": " if I write P,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 725.1,
+            "end": 727.1,
+            "text": " background color aqua."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 727.1,
+            "end": 729.1,
+            "text": " It means that"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 729.1,
+            "end": 731.1,
+            "text": " wherever P is the first child of"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 731.1,
+            "end": 733.1,
+            "text": " its parent,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 733.1,
+            "end": 735.1,
+            "text": " its background color will be aqua."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 735.1,
+            "end": 737.1,
+            "text": " As you can see in this case,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 737.1,
+            "end": 739.1,
+            "text": " I have put a main tag here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 739.1,
+            "end": 741.1,
+            "text": " And here it is written P, I am first."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 741.1,
+            "end": 743.1,
+            "text": " And then P, I am second."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 743.1,
+            "end": 745.1,
+            "text": " So here you can see that"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 745.1,
+            "end": 747.1,
+            "text": " wherever the first child P is,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 747.1,
+            "end": 749.1,
+            "text": " this class will be applied at this time."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 749.1,
+            "end": 751.1,
+            "text": " So you see that"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 751.1,
+            "end": 753.1,
+            "text": " its background aqua is done here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 753.1,
+            "end": 755.1,
+            "text": " But I will tell you again that"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 755.1,
+            "end": 757.1,
+            "text": " these things are very few in use when you"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 757.1,
+            "end": 759.1,
+            "text": " develop web."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 759.1,
+            "end": 761.1,
+            "text": " So you people do more research"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 761.1,
+            "end": 763.1,
+            "text": " about such pseudo classes."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 763.1,
+            "end": 765.1,
+            "text": " What I will do in the description,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 765.1,
+            "end": 767.1,
+            "text": " that I will put links about"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 767.1,
+            "end": 769.1,
+            "text": " such things. So the additional"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 769.1,
+            "end": 771.1,
+            "text": " reading material that you want,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 771.1,
+            "end": 773.1,
+            "text": " if you want to see more pseudo classes,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 773.1,
+            "end": 775.1,
+            "text": " then you will get its link in the description."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 775.1,
+            "end": 777.1,
+            "text": " And if I forget, then please remind me"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 777.1,
+            "end": 779.1,
+            "text": " that you have not given the link."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 779.1,
+            "end": 781.1,
+            "text": " So I will give all the links to you."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 781.1,
+            "end": 783.1,
+            "text": " You can read about such selectors from there."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 783.1,
+            "end": 785.1,
+            "text": " But now we will move ahead in this course."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 785.1,
+            "end": 787.1,
+            "text": " And we will read about the main things."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 787.1,
+            "end": 789.1,
+            "text": " Because we have to come on very fast projects"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 789.1,
+            "end": 791.1,
+            "text": " and make good real-world apps."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 791.1,
+            "end": 793.1,
+            "text": " And then we have to do back-end,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 793.1,
+            "end": 795.1,
+            "text": " database as well. So we will have to"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 795.1,
+            "end": 797.1,
+            "text": " build a little pace here."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 797.1,
+            "end": 799.1,
+            "text": " I hope you are enjoying this course."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 799.1,
+            "end": 801.1,
+            "text": " If you have not yet done this bookmark,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 801.1,
+            "end": 803.1,
+            "text": " then click on the bookmark and save it."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 803.1,
+            "end": 805.1,
+            "text": " So access the playlist,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 805.1,
+            "end": 807.1,
+            "text": " access the GitHub code,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 807.1,
+            "end": 809.1,
+            "text": " like the video, share it,"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 809.1,
+            "end": 811.1,
+            "text": " and meet me in the next video"
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 811.1,
+            "end": 813.1,
+            "text": " by naming both the lands of the village and uncle."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 813.1,
+            "end": 815.1,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 815.1,
+            "end": 817.1,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "15",
+            "title": "CSS Selectors MasterClass  Sigma Web Development Course",
+            "start": 833.1,
+            "end": 834.1,
+            "text": " ."
+        }
+    ],
+    "text": " Guys, we talked about Selectors in CSS and we said that Selectors are used to select any element which is going to be applied on it. Now, how can we apply style on any type of element and how can we select those elements? For example, Element with an ID, Element with a class, we can target the element by its name. And we can also decide that if a particular type of element is applied in a particular type of element, then it is applied. I will explain the rules of applying this styling in this video and explain the Selectors. It's fun to write a Sigma patch in the comment section of this course. We have to maintain the high energy throughout the course. I want to give you a heads up because this video is a very important video of CSS. So, increase your excitement. Let's go in the computer screen. Let's roll the intro. Alright guys, I have come to my computer screen. The first thing I am going to do is to make a video of 17. And I will say that video 17 is one of the most important videos of CSS. Because if you understand how to selectors work, then your work will be very easy. So, I will make a video 17 from the name, index.html here. And I am going to use the internal CSS style sheet. So that you can see how I am doing it. And here I will do a lot of things. I will turn on the word wrap, turn on the screencast mode so that you can know whatever button I press. And I will write CSS Selectors here. And I will make a div here. And I made a div here. I am a div here. Guys, if you haven't accessed yet, do check out the Sigma web development playlist. And the source code is getting updated. So, you should not be tensed about that. Now, what I am going to do here is a very simple thing. I will preview it first. And I want to red the background of this div. Now, why do you want to red the background of this div? Because I want to see how much space this div is taking. That's why I want to red it. So, I want to red it. So, I will give the background of this div. So, I will tell the div to tag a style tag. I will tell you that the background of the div is red. Now, this is our property. This is the value. I will tell you about other properties and values. But for now, you can understand that this is the property and this is the value. So, what I did here is Element Selector. So, I will write Element Selector here. And I will comment on it. In this, the comments are written like this. Here, forward slash star. Whatever we write in the star forward slash, those are the comments in CSS. So, I added a CSS comment that this is Element Selector. You will see here. So, the background is red. This was our Element Selector. This was the basic Selector. Now, Element Selector, which I have made here, is called Drop X. The drop X is that I add another div here in the moment. So, what will happen? This div's background will also be red. So, if you don't want this div's background to be red, then what will you do? Definitely, you will use any other type of Selector here. And you will use any specific Selector. So, I can say that do one thing. Where the class is red, just red that div. So, I have redded the class here. Now, because I have redded the class here, you will see here, if I write dot red here. And this is the class. So, I will write dot red here. And this is the class. So, I will write dot red here. And after that, if I red the background color, after redding the dot, I will comment on this. I don't want the div to be red. So, I will show you here. This div will be red only. As you can see here. So, this is the class Selector I have used. So, this is our class Selector. I will write here. Class Selector. The next Selector I am going to tell you is ID Selector. And as soon as you listen to the ID Selector, you will guess it. Let us say, I want the hashtag red or let's do one thing. Let's make an ID with the name hashtag green. And if I write background color green, wherever I will give the ID green, it will be green. Here you can see that this is our I am another div. This is not a color, it is not a background color. But as soon as I give it ID green, I will show you. This is green. As you can see, I have given the background color green in the ID green. So, this is our ID Selector. It was very simple. It is very simple. Let's simplify things. Now, let me tell you what is Child Selector. And the source code will do the same thing. So, what is Child Selector? If I want a paragraph in a div to be blue, then I will say, the paragraph color of the paragraph will be blue and what will be the background color? Let's assume that it will be brown. Let's assume that I want this. If I put a paragraph in any div, I am a paragraph inside div. So, what will happen? This selector will be lagoon. Child Selector. Because this is a child of div. This paragraph is a child of div. And I said that if any paragraph is child of div, then what will happen? Then its background will be brown and it will be blue. As simple as that. Now, let me show you one thing. If I wrap this in a div, I will not do the div. I will put it in the main or any other element. I will use the article tab. So, this paragraph is not in div. This paragraph is in div. This paragraph is in article. This paragraph is not in div. I will show you. This selector means that if a child is directly in div, then what will happen? This selector will be applied or not. This is not a direct child. This is an article in div. Then it is in article. This is not a direct child of div. But if I want that if any paragraph is descendant of div, then I have another way. Let me show you. I will say I will use descendant selector. What is descendant selector? We simply write that I will write div. Then I will write a space and then I will write p. I am saying that it should be in div. No matter who it is whether it is in div, article, main, footer, p. It should be in div. Then it should be applied. That is, it should be descendant of div. So you see here that it is again in div property. But when I talk about child selector, then child selector should be a direct child. Then it will be in div. I hope that you are making sense of all this. Now there is one more universal selector. This means that all the elements I want to give margin is 0 and padding is 0. I will write p0. I can write padding 0 like this. This means that all the elements are 0 and padding is 0. First there was margin and padding which was giving by default but now margin and padding is over. Like you have seen. I hope you have understood this. Now there are many other selectors. But these are the most used selectors. Now I will tell you about other selectors. But these are the ones we will develop our web. So I don't want to confuse you more. Because of that, I can't learn from the main selector. So first you should be aware of this. This is the most important. It has 95% of the web so let's focus on these. I hope you have understood this. You have understood it in a very good way. There is one more selector. I will tell you more. What is its name? Seudo selectors. Now what is this Seudo selector? I want to know that I have a link. I will write Universal selector. Universal selector. Ok. Universal selector. What is this? Why is the comment not working? Now what I will do here? I will write PCudo PCudo Yes, I know. Don't write in the comment. PCudo is not Seudo. It is Pneumonia. I know that P is silent. So please tell me in the comment section. When I was silent, I would have left it like this. Tell me in the comment section. I will share the knowledge with you. And that is Seudo selectors. Now I have a link. I have a link. The link of the LIN. Now I will write Https www.google.com And I will write Go to Google. Go to Google. You will say that there is something new in Google. I want the color of this. Let us say White. Yellow. I will visit it. I want A visitate. A visitate What is the color of that? Yellow. I will yellow the color. Will it be yellow? Yes. So anchor text. I will use the color of the Seudo selectors. After the visitate I will use the color of the Seudo selectors. So here you can see the color change. Now if you do a link. That is the link which is not visited. Suppose you want the color green. So I will put any link. What will be the color of that? Suppose I go to Facebook. And Yes Google also takes G as an example. Will it be green? No. Maybe I have already visited Facebook. Sorry. I have visited Google. I will have to write Facebook here. So I will write Facebook. What will happen if I do Facebook 2? Yes. I will do Facebook 2. I have not visited Facebook 2.com. I have actually visited Facebook 2.com. If you remember it, it is in the initial few lectures. So that is why I am showing it. Now I will tell you about two more selectors. Link related. One is A-Active. If you type the pseudo selector, you can see the image in the suggestion. Now if I want A-Active to be the background color red. So as soon as I click on any link, the background color will be red. So A-Active means when you click, then it will be the background color red. As soon as I click, the background color will be red. I know that ideally you do not want to use background color red. But that is just an example. To show you how it is done, the easiest thing for me is to red the background color. Now apart from anchor tag, we have some pseudo selectors. The answer is yes. Definitely. One is hover. If I want to hover on the anchor tag, and I want the background color to be red. Or the background color to be yellow. If I hover, you can see that the background color is yellow. As soon as I hover, I have written A-hover and the background color is yellow. So these are some pseudo selectors. Now I will tell you one more pseudo selector. And that would be if I want to have a div whose class is Selector and I write Selector. I will name it one. You do not get confused with the selector. So here I will tell you about the first child pseudo selector. Which may be a little tricky. But these are pseudo selectors. So this pseudo selector if I write P, background color aqua. It means that wherever P is the first child of its parent, its background color will be aqua. As you can see in this case, I have put a main tag here. And here it is written P, I am first. And then P, I am second. So here you can see that wherever the first child P is, this class will be applied at this time. So you see that its background aqua is done here. But I will tell you again that these things are very few in use when you develop web. So you people do more research about such pseudo classes. What I will do in the description, that I will put links about such things. So the additional reading material that you want, if you want to see more pseudo classes, then you will get its link in the description. And if I forget, then please remind me that you have not given the link. So I will give all the links to you. You can read about such selectors from there. But now we will move ahead in this course. And we will read about the main things. Because we have to come on very fast projects and make good real-world apps. And then we have to do back-end, database as well. So we will have to build a little pace here. I hope you are enjoying this course. If you have not yet done this bookmark, then click on the bookmark and save it. So access the playlist, access the GitHub code, like the video, share it, and meet me in the next video by naming both the lands of the village and uncle. Thank you so much guys for watching this video. And I will see you next time. ."
+}

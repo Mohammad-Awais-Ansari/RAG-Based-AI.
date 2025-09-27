@@ -1,0 +1,4464 @@
+{
+    "chunks": [
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 0.0,
+            "end": 3.24,
+            "text": " In today's video, I will tell you about the heading and paragraphs,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 3.24,
+            "end": 6.4,
+            "text": " and also about the anchor text."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 6.4,
+            "end": 9.88,
+            "text": " If you have liked this course, then do like this video."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 9.88,
+            "end": 12.32,
+            "text": " Your likes will help me in getting free courses."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 12.32,
+            "end": 15.64,
+            "text": " In this video, we will make a small project, which will be a bookmark website."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 15.64,
+            "end": 20.2,
+            "text": " This bookmark website will help you in getting all your favorite websites in one place."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 20.2,
+            "end": 22.080000000000002,
+            "text": " You will be able to use this in actual use."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 22.080000000000002,
+            "end": 23.48,
+            "text": " So let's start quickly."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 23.48,
+            "end": 26.44,
+            "text": " Write down in the comments, sigma batch OP."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 26.44,
+            "end": 27.84,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 30.0,
+            "end": 40.4,
+            "text": " So guys, as you can see, it has already been matched in the computer screen."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 40.4,
+            "end": 43.76,
+            "text": " And if you haven't accessed the playlist yet, then you can access it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 43.76,
+            "end": 52.8,
+            "text": " One more thing I want to tell you is that if you go to github.com, you will get the github repo of sigma web dev course."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 52.8,
+            "end": 55.72,
+            "text": " Now I have made all the videos in it in different folders."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 55.72,
+            "end": 57.56,
+            "text": " And the committee is also made in different folders."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 57.56,
+            "end": 58.52,
+            "text": " So you will get it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 58.52,
+            "end": 61.88,
+            "text": " So you have to access it so that you get the source code."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 61.88,
+            "end": 64.36,
+            "text": " I will put the video in the description as well."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 64.36,
+            "end": 66.08,
+            "text": " So there is no problem."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 66.08,
+            "end": 69.32000000000001,
+            "text": " Now we will make a very basic website today."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 69.32000000000001,
+            "end": 73.28,
+            "text": " But it will be very important for us because it will be our first useful website."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 73.28,
+            "end": 74.80000000000001,
+            "text": " So I will not take much time."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 74.80000000000001,
+            "end": 79.04,
+            "text": " I will make a new folder in this sigma web dev folder."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 79.04,
+            "end": 82.12,
+            "text": " And I will name it video4 because it is our fourth video."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 82.12,
+            "end": 83.84,
+            "text": " So I will name it video4."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 84.8,
+            "end": 88.48,
+            "text": " I will click on open with code to open this folder in our vscode."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 88.48,
+            "end": 91.48,
+            "text": " After doing this, I will do the same thing that we always do."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 91.48,
+            "end": 97.96000000000001,
+            "text": " Index.html, main.css, style.css and script.js."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 97.96000000000001,
+            "end": 99.72,
+            "text": " We usually make these three files."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 99.72,
+            "end": 101.28,
+            "text": " If I write css, I will write here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 101.28,
+            "end": 102.72,
+            "text": " If I write script, I will write here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 102.72,
+            "end": 107.60000000000001,
+            "text": " But for now, I will just write the exclamation mark here and write it in this way."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 107.60000000000001,
+            "end": 109.48,
+            "text": " My bookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 109.48,
+            "end": 111.60000000000001,
+            "text": " Okay, so we are going to make a bookmark website."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 111.60000000000001,
+            "end": 113.36,
+            "text": " I will write the code here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 114.0,
+            "end": 115.72,
+            "text": " So you must have seen the titles like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 115.72,
+            "end": 117.44,
+            "text": " Now I will write H1."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 117.44,
+            "end": 118.68,
+            "text": " What happens with H1?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 118.68,
+            "end": 122.12,
+            "text": " You can use H1 to add heading to your web page."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 122.12,
+            "end": 123.44,
+            "text": " We have talked about basic structure."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 123.44,
+            "end": 125.56,
+            "text": " We said that this is HTML page."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 125.56,
+            "end": 129.32,
+            "text": " HTML lang is equal to en, lang is an attribute and its value is en."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 129.32,
+            "end": 131.04,
+            "text": " This page's content is in English."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 131.04,
+            "end": 132.8,
+            "text": " It tells this search engine."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 132.8,
+            "end": 135.72,
+            "text": " Or if anyone is taking this web page link,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 135.72,
+            "end": 137.36,
+            "text": " he will know that this web page is in English."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 137.36,
+            "end": 140.2,
+            "text": " He can parse this web page according to that."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 140.2,
+            "end": 144.07999999999998,
+            "text": " The browser will also know that your web page is in English."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 144.07999999999998,
+            "end": 149.56,
+            "text": " Now here is the head in which the metadata, title, page, css is linked."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 149.56,
+            "end": 151.11999999999998,
+            "text": " All these things are information."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 151.11999999999998,
+            "end": 152.76,
+            "text": " The main content is in the body."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 152.76,
+            "end": 156.07999999999998,
+            "text": " Now there is a tag to add heading in the body, which is called H1."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 156.07999999999998,
+            "end": 158.0,
+            "text": " And I am going to write my bookmarks in it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 158.0,
+            "end": 161.72,
+            "text": " So if I write my bookmarks here, we will write this H1 tag."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 161.72,
+            "end": 164.32,
+            "text": " And if I want to do it live here,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 164.32,
+            "end": 168.07999999999998,
+            "text": " I will click here and then I will open it in the browser."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 168.16000000000003,
+            "end": 170.52,
+            "text": " Now look at this, it is showing my bookmarks like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 170.52,
+            "end": 172.84,
+            "text": " Now why should we always use H1?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 172.84,
+            "end": 174.68,
+            "text": " Why didn't I write my bookmarks directly?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 174.68,
+            "end": 179.04000000000002,
+            "text": " Because I am telling the browser that this is my heading and this is my first level heading."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 179.04000000000002,
+            "end": 182.8,
+            "text": " Now suppose I want to keep two types of bookmarks in my bookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 182.8,
+            "end": 184.92000000000002,
+            "text": " One is the main bookmarks and one is the secondary bookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 184.92000000000002,
+            "end": 187.44,
+            "text": " So I will use H2, that is the heading of the second level."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 187.44,
+            "end": 191.48000000000002,
+            "text": " So if you have used Microsoft Word, you will know what H1 and H2 are."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 191.48000000000002,
+            "end": 194.72000000000003,
+            "text": " But if you don't know, I will tell you that H1 is your main level heading."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 194.8,
+            "end": 198.0,
+            "text": " And the other level heading is from H2."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 198.0,
+            "end": 201.64,
+            "text": " Suppose I say main bookmarks and secondary bookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 201.64,
+            "end": 203.07999999999998,
+            "text": " Suppose I do something like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 203.07999999999998,
+            "end": 208.96,
+            "text": " And here I will press Alt, Shift and down arrow."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 208.96,
+            "end": 211.64,
+            "text": " I will do the work. Why don't I turn on the screencast mode?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 211.64,
+            "end": 215.4,
+            "text": " So what I did here is, Alt, Shift and down arrow are replicated."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 215.4,
+            "end": 216.84,
+            "text": " This is the shortcut for VS Code."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 216.84,
+            "end": 218.76,
+            "text": " I would like to tell you another shortcut for VS Code."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 218.76,
+            "end": 223.24,
+            "text": " If you press Alt in your keyboard and then wherever you click, it will become a cursor."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 223.32000000000002,
+            "end": 226.0,
+            "text": " Suppose I click outside, it will become a cursor."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 226.0,
+            "end": 230.24,
+            "text": " But by pressing Alt, if I click somewhere else, it will become a cursor."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 230.24,
+            "end": 233.4,
+            "text": " Suppose I want to do the bookmarks with the help of the code."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 233.4,
+            "end": 235.4,
+            "text": " So my bookmarks dash code with the help of the code."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 236.68,
+            "end": 237.72,
+            "text": " I can write something like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 237.72,
+            "end": 238.56,
+            "text": " How did I do this?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 238.56,
+            "end": 240.48000000000002,
+            "text": " I clicked here and then pressed Alt."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 240.48000000000002,
+            "end": 244.48000000000002,
+            "text": " And wherever I click, I will get multiple cursor."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 244.48000000000002,
+            "end": 247.64000000000001,
+            "text": " Then whatever I type, it will come in multiple cursor."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 247.64000000000001,
+            "end": 250.92000000000002,
+            "text": " Wherever there are cursor, whatever I type, it will be visible."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 250.92000000000002,
+            "end": 253.12,
+            "text": " Isn't it fun? Like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 253.12,
+            "end": 255.56,
+            "text": " So I will remove it like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 255.56,
+            "end": 256.92,
+            "text": " And you will see that it will be updated."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 256.92,
+            "end": 258.28000000000003,
+            "text": " So this is my main heading."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 258.28000000000003,
+            "end": 259.36,
+            "text": " This is my H2."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 259.36,
+            "end": 262.52,
+            "text": " Similarly, we have H6 heading with H1 H2."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 262.52,
+            "end": 264.24,
+            "text": " Suppose you gave a main heading."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 264.24,
+            "end": 266.68,
+            "text": " After the main heading, you gave a secondary heading."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 266.68,
+            "end": 269.16,
+            "text": " Then after that, you had to give some heading in it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 269.16,
+            "end": 269.8,
+            "text": " And so on."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 269.8,
+            "end": 271.6,
+            "text": " You had to give a lot of subheadings."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 271.6,
+            "end": 273.68,
+            "text": " Then you can give H6 heading."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 273.68,
+            "end": 275.08,
+            "text": " H6 is more than enough."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 275.08,
+            "end": 277.56,
+            "text": " Html has given up to 6 headings."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 277.56,
+            "end": 279.8,
+            "text": " You will never need H7."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 279.8,
+            "end": 281.64,
+            "text": " If you talk in practical life."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 281.64,
+            "end": 283.96,
+            "text": " And if you read it, you can use H6 repeatedly."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 283.96,
+            "end": 286.0,
+            "text": " Because it is so small after H1."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 286.0,
+            "end": 288.2,
+            "text": " That H6 will become very small."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 288.2,
+            "end": 290.2,
+            "text": " So it will not be so small."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 290.2,
+            "end": 291.24,
+            "text": " Now what I will do here?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 291.24,
+            "end": 293.24,
+            "text": " I will stop Alt Shift down."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 293.24,
+            "end": 294.68,
+            "text": " I will replicate it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 294.68,
+            "end": 295.71999999999997,
+            "text": " And I will click here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 295.71999999999997,
+            "end": 296.56,
+            "text": " I will press Alt."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 296.56,
+            "end": 300.28,
+            "text": " I am telling you all these shortcuts so that your productivity increases."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 300.28,
+            "end": 302.84,
+            "text": " Now I have put two cursor here and here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 302.84,
+            "end": 304.68,
+            "text": " I will press backspace and H3."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 304.68,
+            "end": 305.71999999999997,
+            "text": " Then I will click here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 305.71999999999997,
+            "end": 306.36,
+            "text": " I will press Alt."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 306.36,
+            "end": 306.91999999999996,
+            "text": " I will click here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 306.91999999999996,
+            "end": 308.0,
+            "text": " I will press H4."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 308.0,
+            "end": 308.91999999999996,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 308.91999999999996,
+            "end": 310.24,
+            "text": " And I will click here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 310.24,
+            "end": 311.08,
+            "text": " I will click here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 311.08,
+            "end": 312.44,
+            "text": " I will click H5."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 312.44,
+            "end": 313.0,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 313.0,
+            "end": 314.32,
+            "text": " After that I will click here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 314.32,
+            "end": 315.44,
+            "text": " I will click here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 315.44,
+            "end": 316.84000000000003,
+            "text": " I will click H6 here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 316.84000000000003,
+            "end": 317.92,
+            "text": " So it is H6."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 317.92,
+            "end": 318.96000000000004,
+            "text": " Now what I will do?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 318.96000000000004,
+            "end": 321.28000000000003,
+            "text": " I will write here using H1 so that you know."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 321.28000000000003,
+            "end": 323.28000000000003,
+            "text": " I will write using here at least."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 323.28000000000003,
+            "end": 324.2,
+            "text": " I will press space."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 324.2,
+            "end": 325.44,
+            "text": " I will write using."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 325.44,
+            "end": 326.40000000000003,
+            "text": " I will write H."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 326.40000000000003,
+            "end": 327.88,
+            "text": " And here I have left my work."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 327.88,
+            "end": 328.44,
+            "text": " Click here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 328.44,
+            "end": 331.48,
+            "text": " Two, three, four, five and six."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 331.48,
+            "end": 333.0,
+            "text": " And you see something like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 333.0,
+            "end": 334.8,
+            "text": " So you know that H1 is like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 334.8,
+            "end": 335.64,
+            "text": " H2 is like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 335.64,
+            "end": 336.40000000000003,
+            "text": " H3 is so small."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 336.40000000000003,
+            "end": 337.2,
+            "text": " H4 is so small."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 337.2,
+            "end": 338.04,
+            "text": " H5 is so small."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 338.04,
+            "end": 339.44,
+            "text": " H6 is so small."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 339.52,
+            "end": 341.08,
+            "text": " And what will happen if it is smaller than H6?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 341.08,
+            "end": 342.84,
+            "text": " This will be over in a while."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 342.84,
+            "end": 344.68,
+            "text": " So H6 is more than enough."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 344.68,
+            "end": 347.76,
+            "text": " So I will show you a practical demonstration of this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 347.76,
+            "end": 349.48,
+            "text": " For example, this is my HTML tutorial."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 349.48,
+            "end": 350.6,
+            "text": " So here I have given the main heading."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 350.6,
+            "end": 351.48,
+            "text": " HTML introduction."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 351.48,
+            "end": 353.28,
+            "text": " After this I have given the word as HTML."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 353.28,
+            "end": 354.8,
+            "text": " Then I have given the features of HTML."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 354.8,
+            "end": 356.44,
+            "text": " I have given this from H1."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 356.44,
+            "end": 357.76,
+            "text": " I have given this from H2."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 357.76,
+            "end": 360.0,
+            "text": " After that I have given something in H2."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 360.0,
+            "end": 361.04,
+            "text": " So I have given something from H3."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 361.04,
+            "end": 361.92,
+            "text": " There is something in it too."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 361.92,
+            "end": 365.08,
+            "text": " Like here Y the term hypertext and markup language was."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 365.08,
+            "end": 366.2,
+            "text": " This is heading 2."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 366.2,
+            "end": 367.44,
+            "text": " What is the main heading page?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 367.44,
+            "end": 368.72,
+            "text": " HTML introduction."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 368.84000000000003,
+            "end": 370.44000000000005,
+            "text": " After this, this is sub-heading."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 370.44000000000005,
+            "end": 372.36,
+            "text": " I had to give an exercise in this too."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 372.36,
+            "end": 374.52000000000004,
+            "text": " So I used H3 in it too."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 374.52000000000004,
+            "end": 376.64000000000004,
+            "text": " Then I came back to H2."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 376.64000000000004,
+            "end": 377.6,
+            "text": " Because it was in it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 377.6,
+            "end": 382.24,
+            "text": " So H1, H3, H4, H5, H6 are used to build the hierarchy."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 382.24,
+            "end": 382.76000000000005,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 382.76000000000005,
+            "end": 384.44000000000005,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 384.44000000000005,
+            "end": 385.64000000000004,
+            "text": " Many people are commenting."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 385.64000000000004,
+            "end": 386.92,
+            "text": " You are starting very slowly."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 386.92,
+            "end": 387.8,
+            "text": " So we know."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 387.8,
+            "end": 390.68,
+            "text": " So I am making this course as a beginner course."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 390.68,
+            "end": 392.36,
+            "text": " When I tell you about HTML,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 392.36,
+            "end": 394.32000000000005,
+            "text": " then you will say yes."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 394.32000000000005,
+            "end": 394.88000000000005,
+            "text": " It is very easy."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 394.88000000000005,
+            "end": 395.88000000000005,
+            "text": " Then I will tell you a little bit of the CSS."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 395.88000000000005,
+            "end": 396.8,
+            "text": " You will say yes."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 396.8,
+            "end": 397.40000000000003,
+            "text": " This also comes."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 397.4,
+            "end": 399.15999999999997,
+            "text": " Then I will say JavaScript."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 399.15999999999997,
+            "end": 399.96,
+            "text": " Yes, okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 399.96,
+            "end": 400.64,
+            "text": " Give me a little bit."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 400.64,
+            "end": 401.59999999999997,
+            "text": " Then I will say bootstrap."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 401.59999999999997,
+            "end": 402.47999999999996,
+            "text": " Then you will say yes."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 402.47999999999996,
+            "end": 403.96,
+            "text": " This also comes."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 403.96,
+            "end": 404.67999999999995,
+            "text": " There is some problem."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 404.67999999999995,
+            "end": 405.47999999999996,
+            "text": " Then I will say react."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 405.47999999999996,
+            "end": 406.88,
+            "text": " Now people are saying what is happening?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 406.88,
+            "end": 408.23999999999995,
+            "text": " Then take note of the CSS."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 408.23999999999995,
+            "end": 408.91999999999996,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 408.91999999999996,
+            "end": 410.88,
+            "text": " Then after that I will take the things."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 410.88,
+            "end": 412.91999999999996,
+            "text": " I will learn the MongoDB MySQL."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 412.91999999999996,
+            "end": 413.71999999999997,
+            "text": " Then after that,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 413.71999999999997,
+            "end": 416.59999999999997,
+            "text": " I will go up the level of the things."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 416.59999999999997,
+            "end": 417.96,
+            "text": " I had told you, we will raise the bar."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 417.96,
+            "end": 418.47999999999996,
+            "text": " Like anything."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 418.47999999999996,
+            "end": 419.44,
+            "text": " This is what I meant."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 419.44,
+            "end": 421.08,
+            "text": " So when we will do the react."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 421.08,
+            "end": 422.56,
+            "text": " When I will make projects there."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 422.56,
+            "end": 423.76,
+            "text": " When we will do dangerous things."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 423.76,
+            "end": 425.76,
+            "text": " Then I will ask for their comments."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 425.76,
+            "end": 427.15999999999997,
+            "text": " Like what is the level?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 427.16,
+            "end": 427.64000000000004,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 427.64000000000004,
+            "end": 428.96000000000004,
+            "text": " So don't talk about the level."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 428.96000000000004,
+            "end": 429.92,
+            "text": " The level is going to rise."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 429.92,
+            "end": 430.84000000000003,
+            "text": " By doing very well."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 430.84000000000003,
+            "end": 432.0,
+            "text": " So these are our headings."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 432.0,
+            "end": 434.40000000000003,
+            "text": " 6 headings that I would like to keep like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 434.40000000000003,
+            "end": 436.32000000000005,
+            "text": " Now if we want to write a paragraph."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 436.32000000000005,
+            "end": 438.48,
+            "text": " Then you can use the P tag."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 438.48,
+            "end": 439.32000000000005,
+            "text": " P enter."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 439.32000000000005,
+            "end": 440.64000000000004,
+            "text": " This paragraph will come."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 440.64000000000004,
+            "end": 442.44000000000005,
+            "text": " Now I will tell you a shortcut trick."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 442.44000000000005,
+            "end": 445.24,
+            "text": " If you want to bring dummy paragraph in the MET through VS code."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 445.24,
+            "end": 446.28000000000003,
+            "text": " Then what will you do?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 446.28000000000003,
+            "end": 448.28000000000003,
+            "text": " You will write here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 448.28000000000003,
+            "end": 450.08000000000004,
+            "text": " Suppose I have written Lorem23."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 450.08000000000004,
+            "end": 450.72,
+            "text": " And here look."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 450.72,
+            "end": 451.64000000000004,
+            "text": " MET abbreviation came."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 451.64000000000004,
+            "end": 452.76000000000005,
+            "text": " This is Lorem23."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 452.76000000000005,
+            "end": 454.24,
+            "text": " It will give me 23 words."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 454.24,
+            "end": 454.92,
+            "text": " Something like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 454.92,
+            "end": 457.12,
+            "text": " You can write words here with a view."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 457.16,
+            "end": 459.0,
+            "text": " Then you won't get horizontal stroll bar."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 459.0,
+            "end": 460.48,
+            "text": " So wrap this view."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 460.48,
+            "end": 461.28000000000003,
+            "text": " Now here you see."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 461.28000000000003,
+            "end": 461.76,
+            "text": " Lorem."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 461.76,
+            "end": 462.08,
+            "text": " Epsom."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 462.08,
+            "end": 462.48,
+            "text": " Dollar."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 462.48,
+            "end": 462.72,
+            "text": " Sit."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 462.72,
+            "end": 464.76,
+            "text": " This is a dummy text here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 464.76,
+            "end": 466.76,
+            "text": " Why do we want dummy text sometimes?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 466.76,
+            "end": 468.68,
+            "text": " Because we are making templates."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 468.68,
+            "end": 471.6,
+            "text": " And we don't fill that template with anything."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 471.6,
+            "end": 473.88,
+            "text": " Suppose you are making a website."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 473.88,
+            "end": 476.36,
+            "text": " Which looks like OEO rooms."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 476.36,
+            "end": 477.08,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 477.08,
+            "end": 479.44,
+            "text": " Now here OEO become a member."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 479.44,
+            "end": 480.44,
+            "text": " OEO for business."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 480.44,
+            "end": 482.2,
+            "text": " All this I don't have to write here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 482.2,
+            "end": 483.68,
+            "text": " I have only written Lorem from here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 483.68,
+            "end": 483.92,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 483.92,
+            "end": 485.08,
+            "text": " Now I have to write something here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 485.08,
+            "end": 486.0,
+            "text": " So I know Lorem here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 486.0,
+            "end": 486.76,
+            "text": " I write 7 words."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 486.8,
+            "end": 488.64,
+            "text": " So I will enter Lorem 7."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 488.64,
+            "end": 489.88,
+            "text": " Then I will give it to OEO."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 489.88,
+            "end": 491.2,
+            "text": " They will do it as they want."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 491.2,
+            "end": 491.48,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 491.48,
+            "end": 494.44,
+            "text": " So here you use it to fill the place holder."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 494.44,
+            "end": 494.84,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 494.84,
+            "end": 497.59999999999997,
+            "text": " My plan is that we will make the clones of popular websites."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 497.59999999999997,
+            "end": 499.92,
+            "text": " So that you will know how things work."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 499.92,
+            "end": 501.24,
+            "text": " This is also a very popular website."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 501.24,
+            "end": 503.08,
+            "text": " You have used their services."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 503.08,
+            "end": 505.08,
+            "text": " Do tell me in the comment section."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 505.08,
+            "end": 507.32,
+            "text": " Now we will see other things."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 507.32,
+            "end": 509.4,
+            "text": " Like here there is a paragraph."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 509.4,
+            "end": 511.48,
+            "text": " How to style it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 511.48,
+            "end": 514.24,
+            "text": " And all these things are done through CSS."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 514.24,
+            "end": 515.28,
+            "text": " Now in the paragraph."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 515.28,
+            "end": 516.0,
+            "text": " Look here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 516.0,
+            "end": 518.16,
+            "text": " When I wrote Lorem 23, there are so many texts."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 518.16,
+            "end": 519.68,
+            "text": " Now I will enter P."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 519.68,
+            "end": 521.36,
+            "text": " If I write Lorem 10 here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 521.36,
+            "end": 522.6,
+            "text": " Then there will be only 10 words."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 522.6,
+            "end": 523.0,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 523.0,
+            "end": 524.72,
+            "text": " And if I write Lorem 100 if I want."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 524.72,
+            "end": 526.64,
+            "text": " If my page will be filled too much."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 526.64,
+            "end": 528.0,
+            "text": " Then I can do that too."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 528.0,
+            "end": 530.4399999999999,
+            "text": " So this Lorem value trick is very good."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 530.4399999999999,
+            "end": 531.6,
+            "text": " You will enjoy it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 531.6,
+            "end": 534.04,
+            "text": " And whenever we make a clone of popular websites."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 534.04,
+            "end": 535.92,
+            "text": " I will make a clone of Amazon.in."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 535.92,
+            "end": 536.1999999999999,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 536.1999999999999,
+            "end": 537.68,
+            "text": " I make a clone of Amazon.in."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 537.68,
+            "end": 539.72,
+            "text": " So here I have to write something."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 539.72,
+            "end": 540.0,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 540.0,
+            "end": 541.48,
+            "text": " Now I can't see much text here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 541.48,
+            "end": 542.76,
+            "text": " Suppose I have to write 3 words here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 542.76,
+            "end": 544.1999999999999,
+            "text": " So I will write Lorem 3."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 544.2,
+            "end": 546.0,
+            "text": " I won't think about makeup products."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 546.0,
+            "end": 548.0,
+            "text": " I will write Lorem 4 or Lorem 3."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 548.0,
+            "end": 549.08,
+            "text": " I will write Lorem 2."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 549.08,
+            "end": 550.5600000000001,
+            "text": " And I will make a template and ready it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 550.5600000000001,
+            "end": 551.6400000000001,
+            "text": " And then whatever is there."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 551.6400000000001,
+            "end": 553.12,
+            "text": " It will come in my database."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 553.12,
+            "end": 557.44,
+            "text": " And I can get it in text in a very different way."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 557.44,
+            "end": 558.36,
+            "text": " Many people asked me."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 558.36,
+            "end": 559.6800000000001,
+            "text": " Will this course be ready?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 559.6800000000001,
+            "end": 560.44,
+            "text": " The answer is yes."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 560.44,
+            "end": 562.0400000000001,
+            "text": " This course is going to be ready."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 562.0400000000001,
+            "end": 562.8000000000001,
+            "text": " Absolutely."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 562.8000000000001,
+            "end": 564.0,
+            "text": " I will make you people."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 564.0,
+            "end": 566.36,
+            "text": " That you will be able to do the actual industry level jobs."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 566.36,
+            "end": 568.5600000000001,
+            "text": " Through this course learning."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 568.5600000000001,
+            "end": 571.0400000000001,
+            "text": " Now let's talk about what are the attributes in HTML."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 571.0400000000001,
+            "end": 572.5600000000001,
+            "text": " These are the attributes in HTML."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 572.56,
+            "end": 574.2399999999999,
+            "text": " Like I used HTML tag."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 574.2399999999999,
+            "end": 575.28,
+            "text": " Lang is equal to en."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 575.28,
+            "end": 576.64,
+            "text": " Lang is an attribute."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 576.64,
+            "end": 578.76,
+            "text": " We didn't use any attribute in the body."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 578.76,
+            "end": 580.5999999999999,
+            "text": " We didn't use any attribute in H1."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 580.5999999999999,
+            "end": 582.0,
+            "text": " We didn't use any attribute in P."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 582.0,
+            "end": 584.52,
+            "text": " But I can use a style attribute in P."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 584.52,
+            "end": 587.0,
+            "text": " Which is called inline CSS."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 587.0,
+            "end": 590.0,
+            "text": " If I red the background color here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 590.0,
+            "end": 591.1199999999999,
+            "text": " Like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 591.1199999999999,
+            "end": 592.9599999999999,
+            "text": " The background color will get red."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 592.9599999999999,
+            "end": 594.4,
+            "text": " It is called inline CSS."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 594.4,
+            "end": 595.4,
+            "text": " Through style attribute."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 595.4,
+            "end": 597.92,
+            "text": " So style is equal to if you add CSS."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 597.92,
+            "end": 599.64,
+            "text": " First we had to add CSS here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 599.64,
+            "end": 601.68,
+            "text": " But if you add style is equal to."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 601.7199999999999,
+            "end": 604.1999999999999,
+            "text": " So you will get this background red here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 604.1999999999999,
+            "end": 604.9599999999999,
+            "text": " Let me show you."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 604.9599999999999,
+            "end": 607.0,
+            "text": " You got this red red background."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 607.0,
+            "end": 608.4,
+            "text": " I will teal it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 608.4,
+            "end": 610.04,
+            "text": " Or I will do this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 610.04,
+            "end": 610.4799999999999,
+            "text": " Thistle."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 610.4799999999999,
+            "end": 611.64,
+            "text": " This color is looking good."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 611.64,
+            "end": 613.4399999999999,
+            "text": " So I can also add style inline."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 613.4399999999999,
+            "end": 615.5999999999999,
+            "text": " But when you make an industry level website."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 615.5999999999999,
+            "end": 617.4399999999999,
+            "text": " We use inline styles very less."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 617.4399999999999,
+            "end": 619.0799999999999,
+            "text": " Because the sustainability decreases."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 619.0799999999999,
+            "end": 620.88,
+            "text": " Reusability decreases."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 620.88,
+            "end": 623.76,
+            "text": " So we want to shift small bundles on the browser."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 623.76,
+            "end": 626.3199999999999,
+            "text": " And our website is more optimized."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 626.3199999999999,
+            "end": 627.9599999999999,
+            "text": " That's why we avoid all these things."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 627.9599999999999,
+            "end": 629.8,
+            "text": " But inline CSS has a style tag."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 629.8,
+            "end": 632.52,
+            "text": " But here style is an attribute."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 632.52,
+            "end": 633.3199999999999,
+            "text": " P is a tag."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 633.3199999999999,
+            "end": 634.92,
+            "text": " P tag is an attribute style."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 634.92,
+            "end": 637.64,
+            "text": " Through which we can style this element."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 637.64,
+            "end": 639.52,
+            "text": " We will also have to talk about many other attributes."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 639.52,
+            "end": 643.4799999999999,
+            "text": " Attributes basically give an enhanced functionality to an element."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 643.4799999999999,
+            "end": 645.16,
+            "text": " Like this paragraph."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 645.16,
+            "end": 647.12,
+            "text": " We gave a style."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 647.12,
+            "end": 648.12,
+            "text": " Which was background color."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 648.12,
+            "end": 648.8399999999999,
+            "text": " Thistle."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 648.8399999999999,
+            "end": 650.1999999999999,
+            "text": " To give this background color."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 650.1999999999999,
+            "end": 652.4399999999999,
+            "text": " We used style attribute."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 652.4399999999999,
+            "end": 654.92,
+            "text": " Similarly, to give properties."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 654.92,
+            "end": 656.12,
+            "text": " We used an attribute to any tag."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 656.12,
+            "end": 657.52,
+            "text": " To give an element to any other element."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 657.52,
+            "end": 660.2,
+            "text": " We use attributes like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 660.2,
+            "end": 662.6,
+            "text": " Like if we talk about link."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 662.6,
+            "end": 664.28,
+            "text": " We talked about link colon CSS."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 664.28,
+            "end": 665.68,
+            "text": " Relic attribute in link."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 665.68,
+            "end": 667.0,
+            "text": " Hrfx attribute."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 667.0,
+            "end": 669.08,
+            "text": " So what can we do with this attribute?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 669.08,
+            "end": 671.88,
+            "text": " We can apply this CSS style sheet."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 671.88,
+            "end": 676.0,
+            "text": " Like background color."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 676.0,
+            "end": 677.24,
+            "text": " I say here body first."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 677.24,
+            "end": 677.64,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 677.64,
+            "end": 680.16,
+            "text": " What we want in body is background color."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 680.16,
+            "end": 681.36,
+            "text": " And don't take its tension."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 681.36,
+            "end": 682.24,
+            "text": " Don't take its tension."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 682.24,
+            "end": 683.24,
+            "text": " How is it happening?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 683.24,
+            "end": 685.08,
+            "text": " Because in CSS all this will be told."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 685.12,
+            "end": 687.32,
+            "text": " But I am telling you that I am doing hot pink."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 687.32,
+            "end": 687.84,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 687.84,
+            "end": 690.72,
+            "text": " Listen to another functionality of VS code."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 690.72,
+            "end": 692.2,
+            "text": " This ninja technique will be useful."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 692.2,
+            "end": 693.4000000000001,
+            "text": " Over here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 693.4000000000001,
+            "end": 696.72,
+            "text": " And here you can choose the color of the object."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 696.72,
+            "end": 697.48,
+            "text": " Around it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 697.48,
+            "end": 698.08,
+            "text": " Like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 698.08,
+            "end": 699.2,
+            "text": " I will leave it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 699.2,
+            "end": 700.0400000000001,
+            "text": " And do like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 700.0400000000001,
+            "end": 700.88,
+            "text": " So you see here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 700.88,
+            "end": 703.36,
+            "text": " The background color of my body is like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 703.36,
+            "end": 703.96,
+            "text": " How did you like it?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 703.96,
+            "end": 704.5600000000001,
+            "text": " Ninja technique."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 704.5600000000001,
+            "end": 705.12,
+            "text": " Write in the comment."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 705.12,
+            "end": 706.88,
+            "text": " Ninja technique is very different."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 706.88,
+            "end": 707.5200000000001,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 707.5200000000001,
+            "end": 711.0,
+            "text": " Now we are back in index.html."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 711.0,
+            "end": 712.2,
+            "text": " I can remove it if I want."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 712.2,
+            "end": 714.96,
+            "text": " If I comment it, then this style sheet will not be there."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 715.0400000000001,
+            "end": 715.88,
+            "text": " Which is very natural."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 715.88,
+            "end": 717.88,
+            "text": " The background color was coming from this style sheet."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 717.88,
+            "end": 718.48,
+            "text": " It was removed."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 718.48,
+            "end": 720.4000000000001,
+            "text": " This background color was coming from inline CSS."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 720.4000000000001,
+            "end": 721.12,
+            "text": " So it didn't remove."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 721.12,
+            "end": 722.08,
+            "text": " Which is very natural."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 722.08,
+            "end": 722.2800000000001,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 722.2800000000001,
+            "end": 723.12,
+            "text": " It is very normal."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 723.12,
+            "end": 726.6,
+            "text": " Here I had settled this style is equal to background color."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 726.6,
+            "end": 728.76,
+            "text": " Because of which its background color was visible."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 728.76,
+            "end": 731.12,
+            "text": " Now we are going to make a bookmark."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 731.12,
+            "end": 732.76,
+            "text": " A bookmark manager is going to make it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 732.76,
+            "end": 735.44,
+            "text": " BookmarkManager.html."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 735.44,
+            "end": 736.8000000000001,
+            "text": " And I am making it for a different file."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 736.8000000000001,
+            "end": 739.76,
+            "text": " Because here I have told you different headings."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 739.76,
+            "end": 742.08,
+            "text": " I am going to make a useful bookmark manager."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 742.08,
+            "end": 743.08,
+            "text": " I will write here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 743.5200000000001,
+            "end": 746.12,
+            "text": " BookmarkManager.html."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 747.12,
+            "end": 749.6,
+            "text": " Now you might ask why you are making this bookmark manager in Chrome."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 749.6,
+            "end": 751.4000000000001,
+            "text": " This is made by our hands."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 751.4000000000001,
+            "end": 752.88,
+            "text": " This will be our child."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 752.88,
+            "end": 754.08,
+            "text": " We have made it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 754.08,
+            "end": 756.5200000000001,
+            "text": " So you will get a different value for it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 756.5200000000001,
+            "end": 758.6,
+            "text": " Because you made this yourself."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 758.6,
+            "end": 759.76,
+            "text": " Someone made a software."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 759.76,
+            "end": 760.5600000000001,
+            "text": " You bought it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 760.5600000000001,
+            "end": 761.88,
+            "text": " You made a software yourself."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 761.88,
+            "end": 764.2800000000001,
+            "text": " So the software you made yourself is different."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 764.2800000000001,
+            "end": 764.88,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 764.88,
+            "end": 766.0400000000001,
+            "text": " Now you can see here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 766.0400000000001,
+            "end": 767.5200000000001,
+            "text": " BookmarkManager code was written."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 767.5200000000001,
+            "end": 770.5600000000001,
+            "text": " I will write H1 here and write MyBookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 770.5600000000001,
+            "end": 771.2,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 771.2,
+            "end": 772.2,
+            "text": " I will write MyBookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 772.2,
+            "end": 773.72,
+            "text": " Now I will write H2 here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 773.72,
+            "end": 775.88,
+            "text": " I will write Primary Bookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 775.88,
+            "end": 779.2,
+            "text": " And after that I will write secondary bookmarks from H2."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 779.2,
+            "end": 779.76,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 779.76,
+            "end": 782.48,
+            "text": " In fact, if I put all shift buttons here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 782.48,
+            "end": 785.48,
+            "text": " And I will write secondary bookmarks here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 785.48,
+            "end": 786.2,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 786.2,
+            "end": 787.8000000000001,
+            "text": " I can write secondary bookmarks here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 787.8000000000001,
+            "end": 788.88,
+            "text": " Now what I will do?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 788.88,
+            "end": 791.12,
+            "text": " I will write Google in a paragraph."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 791.12,
+            "end": 792.4000000000001,
+            "text": " Or I will write Google like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 792.4000000000001,
+            "end": 792.76,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 792.76,
+            "end": 794.0400000000001,
+            "text": " We will write it from the list."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 794.0400000000001,
+            "end": 796.6800000000001,
+            "text": " But in the coming videos, I will tell you."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 796.6800000000001,
+            "end": 798.6800000000001,
+            "text": " How to use the list."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 798.6800000000001,
+            "end": 800.0400000000001,
+            "text": " For now, you can understand."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 800.0400000000001,
+            "end": 800.48,
+            "text": " Google."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 800.48,
+            "end": 803.76,
+            "text": " Suppose I write it here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 803.76,
+            "end": 804.5600000000001,
+            "text": " Open Google."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 804.5600000000001,
+            "end": 805.5600000000001,
+            "text": " And what will I do here?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 805.5600000000001,
+            "end": 806.6800000000001,
+            "text": " I will use Anchor Tag."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 806.6800000000001,
+            "end": 808.52,
+            "text": " So as I enter A,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 808.52,
+            "end": 810.64,
+            "text": " one of A's mandatory attribute is Href."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 810.64,
+            "end": 813.32,
+            "text": " Href means that you click it and go to which link."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 813.32,
+            "end": 815.04,
+            "text": " So I will write Href is equal to"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 815.04,
+            "end": 818.48,
+            "text": " https://www.google.com."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 818.48,
+            "end": 820.9200000000001,
+            "text": " So it will go to this address whenever you click on Open Google."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 820.9200000000001,
+            "end": 824.24,
+            "text": " And I will cut the Open Google here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 824.24,
+            "end": 826.76,
+            "text": " That is, the content of the stack will be like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 826.76,
+            "end": 827.76,
+            "text": " And here you can see"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 827.76,
+            "end": 828.84,
+            "text": " A Href is equal to"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 828.84,
+            "end": 829.96,
+            "text": " this or Open Google."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 829.96,
+            "end": 831.2800000000001,
+            "text": " It is called Anchor Tag."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 831.2800000000001,
+            "end": 833.1600000000001,
+            "text": " Which helps us to make links."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 833.1600000000001,
+            "end": 835.1600000000001,
+            "text": " You must have seen many such links."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 835.1600000000001,
+            "end": 836.44,
+            "text": " Now you see here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 836.44,
+            "end": 841.96,
+            "text": " As soon as I go to bookmarkmanager.html,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 841.96,
+            "end": 844.8000000000001,
+            "text": " you can see here that you can see all the bookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 844.8000000000001,
+            "end": 845.9200000000001,
+            "text": " You can see Open Google."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 845.9200000000001,
+            "end": 846.8000000000001,
+            "text": " Now I will click on it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 846.8000000000001,
+            "end": 847.52,
+            "text": " Then Google will open."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 847.52,
+            "end": 848.2800000000001,
+            "text": " You can see."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 848.2800000000001,
+            "end": 849.4000000000001,
+            "text": " Now one thing you noticed."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 849.4000000000001,
+            "end": 850.52,
+            "text": " When I did not click on it,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 850.52,
+            "end": 851.4000000000001,
+            "text": " then its color was blue."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 851.4000000000001,
+            "end": 852.4000000000001,
+            "text": " Now I visited it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 852.4000000000001,
+            "end": 853.32,
+            "text": " Then its color changed."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 853.32,
+            "end": 855.96,
+            "text": " So its color changes when you visit it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 855.96,
+            "end": 857.72,
+            "text": " That is, it has been converted into a visited link."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 857.88,
+            "end": 860.12,
+            "text": " I am aware that I have visited it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 860.12,
+            "end": 861.72,
+            "text": " Now I will tell you one more thing."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 861.72,
+            "end": 865.08,
+            "text": " If we want to open it in a new tab."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 865.08,
+            "end": 866.08,
+            "text": " Like I am clicking on it,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 866.08,
+            "end": 867.24,
+            "text": " it is opening in the same tab."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 867.24,
+            "end": 869.12,
+            "text": " If you want to open it in a new tab,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 869.12,
+            "end": 870.12,
+            "text": " then you have two ways."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 870.12,
+            "end": 875.5600000000001,
+            "text": " Either you can click on the wheel of your mouse."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 875.5600000000001,
+            "end": 877.5600000000001,
+            "text": " I will tell you one other way."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 877.5600000000001,
+            "end": 880.0,
+            "text": " If you want to open a new tab,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 880.0,
+            "end": 881.8000000000001,
+            "text": " then you can use an attribute."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 881.8000000000001,
+            "end": 883.6,
+            "text": " You can write here"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 883.6,
+            "end": 885.88,
+            "text": " Target is equal to"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 886.64,
+            "end": 888.4,
+            "text": " And VS Code gives you suggestions."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 888.4,
+            "end": 890.16,
+            "text": " So I wrote it by hitting two enter."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 890.16,
+            "end": 891.08,
+            "text": " It is written in the notepad."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 891.08,
+            "end": 893.36,
+            "text": " It is written in some other cheap editor."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 893.36,
+            "end": 894.36,
+            "text": " So what would have happened to you?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 894.36,
+            "end": 895.72,
+            "text": " Means it is cheap according to the quality."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 895.72,
+            "end": 896.64,
+            "text": " Free VS Code is also there."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 896.64,
+            "end": 900.12,
+            "text": " But if you use a cheap editor according to the quality,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 900.12,
+            "end": 902.04,
+            "text": " then Target is equal to"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 902.04,
+            "end": 903.4,
+            "text": " You have to type it completely."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 903.4,
+            "end": 904.48,
+            "text": " It gets a little painful."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 904.48,
+            "end": 906.12,
+            "text": " But if you write it in any way,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 906.12,
+            "end": 906.8,
+            "text": " and what will happen now?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 906.8,
+            "end": 907.6,
+            "text": " Now I will click on it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 907.6,
+            "end": 908.28,
+            "text": " I am clicking."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 908.28,
+            "end": 909.36,
+            "text": " I am not clicking on the mouse wheel."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 909.36,
+            "end": 909.96,
+            "text": " I am clicking."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 909.96,
+            "end": 910.52,
+            "text": " I will click on it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 910.52,
+            "end": 912.12,
+            "text": " I will click on the mouse wheel."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 912.12,
+            "end": 913.44,
+            "text": " Then it will open in the same tab."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 913.44,
+            "end": 915.16,
+            "text": " So I can open it like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 915.16,
+            "end": 917.88,
+            "text": " Now I have written a very simple open Google."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 917.88,
+            "end": 920.52,
+            "text": " If you want, then you can put your favorite website."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 920.52,
+            "end": 924.0799999999999,
+            "text": " You can put whatever website you like."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 924.0799999999999,
+            "end": 925.4399999999999,
+            "text": " You can put good websites."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 925.4399999999999,
+            "end": 927.76,
+            "text": " Friends, now I will write open facebook."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 927.76,
+            "end": 928.9599999999999,
+            "text": " And here you see"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 928.9599999999999,
+            "end": 931.16,
+            "text": " www.facebook.com"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 931.16,
+            "end": 932.7199999999999,
+            "text": " And I will write here"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 932.7199999999999,
+            "end": 933.64,
+            "text": " kora.com"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 933.64,
+            "end": 934.92,
+            "text": " And codewitery.com"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 934.92,
+            "end": 937.16,
+            "text": " And after that we will put here"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 937.16,
+            "end": 939.0799999999999,
+            "text": " Let me put it on which website?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 939.0799999999999,
+            "end": 941.12,
+            "text": " Hmm, youtube.com"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 941.12,
+            "end": 943.1999999999999,
+            "text": " Let's see if it came here or not."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 943.24,
+            "end": 944.2800000000001,
+            "text": " You see here,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 944.2800000000001,
+            "end": 945.6400000000001,
+            "text": " it is coming in one line."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 945.6400000000001,
+            "end": 946.1600000000001,
+            "text": " Okay."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 946.1600000000001,
+            "end": 948.32,
+            "text": " If you want it not to come in one line,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 948.32,
+            "end": 949.88,
+            "text": " then what will you do?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 949.88,
+            "end": 952.2,
+            "text": " You will put it in your own paragraph."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 952.2,
+            "end": 954.0,
+            "text": " This is a very dirty way."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 954.0,
+            "end": 955.24,
+            "text": " I am calling it dirty way."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 955.24,
+            "end": 956.48,
+            "text": " I will tell you in advance."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 956.48,
+            "end": 958.32,
+            "text": " But you close it in a paragraph."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 958.32,
+            "end": 959.1600000000001,
+            "text": " If you want."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 959.1600000000001,
+            "end": 960.36,
+            "text": " And I will press shift."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 960.36,
+            "end": 961.9200000000001,
+            "text": " I will press the right arrow."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 961.9200000000001,
+            "end": 963.6400000000001,
+            "text": " I will press control X."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 963.6400000000001,
+            "end": 964.96,
+            "text": " Then I will press the end."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 964.96,
+            "end": 966.2800000000001,
+            "text": " All the cursors will go to the end."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 966.2800000000001,
+            "end": 967.6800000000001,
+            "text": " Because if you press the end on one cursor,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 967.6800000000001,
+            "end": 969.32,
+            "text": " then they go to the end."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 969.32,
+            "end": 970.76,
+            "text": " And then I will also press control."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 970.76,
+            "end": 972.12,
+            "text": " Now I have used this shortcut."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 972.16,
+            "end": 973.92,
+            "text": " And many of you will be like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 973.92,
+            "end": 975.36,
+            "text": " Yes, what did you do?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 975.36,
+            "end": 976.48,
+            "text": " If you are a beginner."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 976.48,
+            "end": 979.84,
+            "text": " But I simply used the functionality of VS code."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 979.84,
+            "end": 981.28,
+            "text": " The functionality of multiple cursors."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 981.28,
+            "end": 983.28,
+            "text": " I pressed all the other multiple cursors."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 983.28,
+            "end": 984.6,
+            "text": " And after that I used it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 984.6,
+            "end": 986.24,
+            "text": " This is not a good idea."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 986.24,
+            "end": 987.68,
+            "text": " We use the paragraphs."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 987.68,
+            "end": 988.88,
+            "text": " We never make a list."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 988.88,
+            "end": 989.84,
+            "text": " We make a list."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 989.84,
+            "end": 991.32,
+            "text": " But because we have not read the list,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 991.32,
+            "end": 992.52,
+            "text": " then we are using the paragraph."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 992.52,
+            "end": 994.12,
+            "text": " But this will do our job."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 994.12,
+            "end": 995.6,
+            "text": " This will look like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 995.6,
+            "end": 996.84,
+            "text": " And the ones we did not visit,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 996.84,
+            "end": 997.52,
+            "text": " look, they are blue."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 997.52,
+            "end": 998.4,
+            "text": " We visited Facebook."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 998.4,
+            "end": 999.48,
+            "text": " Its color is also purple."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 999.48,
+            "end": 1000.32,
+            "text": " We visited Kora."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1000.32,
+            "end": 1001.64,
+            "text": " Its color is also purple."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1001.64,
+            "end": 1003.24,
+            "text": " So now this is your primary bookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1003.24,
+            "end": 1004.8,
+            "text": " What are your secondary bookmarks?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1004.8,
+            "end": 1006.48,
+            "text": " We will put two secondary bookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1006.48,
+            "end": 1009.64,
+            "text": " The secondary bookmarks are what you visit sometimes."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1009.64,
+            "end": 1010.76,
+            "text": " Follow wikipedia.com."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1010.76,
+            "end": 1012.4399999999999,
+            "text": " wikipedia.com has come here."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1012.4399999999999,
+            "end": 1013.72,
+            "text": " And believe me,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1013.72,
+            "end": 1015.08,
+            "text": " stackoverflow.com."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1015.08,
+            "end": 1016.6,
+            "text": " We will write the spelling correctly."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1016.6,
+            "end": 1019.04,
+            "text": " Stack overflow."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1019.04,
+            "end": 1021.12,
+            "text": " Let's capitalize the stack overflow."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1021.12,
+            "end": 1021.96,
+            "text": " And now look here,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1021.96,
+            "end": 1022.68,
+            "text": " there are secondary bookmarks."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1022.68,
+            "end": 1024.52,
+            "text": " Your Wikipedia and Stack overflow has come."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1024.52,
+            "end": 1026.2,
+            "text": " So this is your bookmark manager."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1026.2,
+            "end": 1028.6,
+            "text": " And you can make this bookmark manager even better."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1028.6,
+            "end": 1030.28,
+            "text": " We will learn CSS styling ahead."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1030.28,
+            "end": 1031.68,
+            "text": " So if you see this as the next one,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1031.68,
+            "end": 1032.3999999999999,
+            "text": " don't worry."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1032.3999999999999,
+            "end": 1034.56,
+            "text": " Don't say that it looks like a very bad next one."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1034.56,
+            "end": 1035.96,
+            "text": " Don't worry about it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1035.96,
+            "end": 1038.84,
+            "text": " Because we will do styling and designing in the coming time."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1038.84,
+            "end": 1040.2,
+            "text": " We will talk about all that."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1040.2,
+            "end": 1042.36,
+            "text": " For now, your bookmark looks like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1042.36,
+            "end": 1044.72,
+            "text": " Bookmark manager code with a R is your title."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1044.72,
+            "end": 1046.28,
+            "text": " And I will write it in H1."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1046.28,
+            "end": 1047.16,
+            "text": " So both will be the same."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1047.16,
+            "end": 1048.0,
+            "text": " Our title and H1."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1048.0,
+            "end": 1049.96,
+            "text": " That is, our title will be the same."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1049.96,
+            "end": 1052.6399999999999,
+            "text": " And my bookmarks will be written here as well."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1052.6399999999999,
+            "end": 1055.44,
+            "text": " So you can make a bookmark manager like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1055.44,
+            "end": 1057.04,
+            "text": " You can actually use it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1057.04,
+            "end": 1059.56,
+            "text": " Now if you save it like this,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1059.56,
+            "end": 1061.6799999999998,
+            "text": " like my bookmark manager.html,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1061.6799999999998,
+            "end": 1064.76,
+            "text": " you can copy it and put it on your desktop if you want."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1064.76,
+            "end": 1066.32,
+            "text": " Whenever you want to open a website,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1066.32,
+            "end": 1068.24,
+            "text": " you can just double click it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1068.24,
+            "end": 1070.6,
+            "text": " If you think that you have to open it from VS code,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1070.6,
+            "end": 1072.24,
+            "text": " then what you have to do is right click it,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1072.24,
+            "end": 1073.6399999999999,
+            "text": " open with it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1073.6399999999999,
+            "end": 1075.04,
+            "text": " Choose another app."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1075.04,
+            "end": 1077.1599999999999,
+            "text": " And then after that, you have to choose Google Chrome."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1077.1599999999999,
+            "end": 1078.08,
+            "text": " Always do it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1078.08,
+            "end": 1079.84,
+            "text": " So like I will choose Google Chrome."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1079.84,
+            "end": 1081.04,
+            "text": " And I will always do it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1081.04,
+            "end": 1082.56,
+            "text": " So whenever I will double click it,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1082.56,
+            "end": 1084.3999999999999,
+            "text": " it will open only with Google Chrome."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1084.3999999999999,
+            "end": 1085.76,
+            "text": " So this was our bookmark manager."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1085.76,
+            "end": 1087.28,
+            "text": " I hope you liked it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1087.28,
+            "end": 1088.84,
+            "text": " Now I have a request from you."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1088.84,
+            "end": 1090.4399999999998,
+            "text": " Today our 4 videos are completed."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1090.4399999999998,
+            "end": 1091.6399999999999,
+            "text": " So if you like the course,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1091.6399999999999,
+            "end": 1094.56,
+            "text": " I want you to share it with your friends and groups."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1094.56,
+            "end": 1096.08,
+            "text": " I know very few people will share it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1096.08,
+            "end": 1097.1999999999998,
+            "text": " But if you do,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1097.1999999999998,
+            "end": 1098.6399999999999,
+            "text": " then I have a lot of courage."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1098.6399999999999,
+            "end": 1101.52,
+            "text": " And I will try to bring more courses like this."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1101.52,
+            "end": 1102.9599999999998,
+            "text": " Many people are shocked and saying,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1102.9599999999998,
+            "end": 1104.04,
+            "text": " how is this course free?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1104.04,
+            "end": 1105.04,
+            "text": " What is the benefit of the app?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1105.04,
+            "end": 1105.84,
+            "text": " How will you earn?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1105.84,
+            "end": 1107.6799999999998,
+            "text": " I will find other ways to make more money."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1107.6799999999998,
+            "end": 1108.84,
+            "text": " But the thing is,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1108.84,
+            "end": 1111.32,
+            "text": " I am going to mark this course"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1111.32,
+            "end": 1113.1599999999999,
+            "text": " as the best course of web development."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1113.1599999999999,
+            "end": 1113.9599999999998,
+            "text": " With everything."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1113.9599999999998,
+            "end": 1115.36,
+            "text": " I will put everything in it."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1115.36,
+            "end": 1118.12,
+            "text": " And I will teach you more with less time."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1118.12,
+            "end": 1120.56,
+            "text": " Many of the companies were upset with me."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1120.56,
+            "end": 1123.3999999999999,
+            "text": " They said, let's launch it on our platform."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1123.3999999999999,
+            "end": 1124.04,
+            "text": " I won't take the name."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1124.04,
+            "end": 1125.52,
+            "text": " But many companies are upset."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1125.52,
+            "end": 1128.3999999999999,
+            "text": " They said, let's launch it as a paid course."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1128.3999999999999,
+            "end": 1129.1999999999998,
+            "text": " Why are you doing this?"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1129.1999999999998,
+            "end": 1130.3999999999999,
+            "text": " You will regret your decision."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1130.3999999999999,
+            "end": 1132.7199999999998,
+            "text": " But hopefully I won't regret my decision."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1132.7199999999998,
+            "end": 1134.28,
+            "text": " To make this course free."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1134.28,
+            "end": 1135.76,
+            "text": " I will earn money in other ways."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1135.76,
+            "end": 1137.4799999999998,
+            "text": " And I will teach you in this course"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1137.4799999999998,
+            "end": 1141.32,
+            "text": " how you can earn more money through web development."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1141.32,
+            "end": 1142.28,
+            "text": " With that said,"
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1142.28,
+            "end": 1144.08,
+            "text": " I will put the link in the description."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1144.08,
+            "end": 1145.0,
+            "text": " The source code of this course."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1145.0,
+            "end": 1147.0,
+            "text": " Otherwise, you can take it from this repository."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1147.0,
+            "end": 1148.52,
+            "text": " That's all for now."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1148.52,
+            "end": 1150.4,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "03",
+            "title": "Heading, Paragraphs and Links  Sigma Web Development Course",
+            "start": 1150.4,
+            "end": 1152.24,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " In today's video, I will tell you about the heading and paragraphs, and also about the anchor text. If you have liked this course, then do like this video. Your likes will help me in getting free courses. In this video, we will make a small project, which will be a bookmark website. This bookmark website will help you in getting all your favorite websites in one place. You will be able to use this in actual use. So let's start quickly. Write down in the comments, sigma batch OP. Let's roll the intro. So guys, as you can see, it has already been matched in the computer screen. And if you haven't accessed the playlist yet, then you can access it. One more thing I want to tell you is that if you go to github.com, you will get the github repo of sigma web dev course. Now I have made all the videos in it in different folders. And the committee is also made in different folders. So you will get it. So you have to access it so that you get the source code. I will put the video in the description as well. So there is no problem. Now we will make a very basic website today. But it will be very important for us because it will be our first useful website. So I will not take much time. I will make a new folder in this sigma web dev folder. And I will name it video4 because it is our fourth video. So I will name it video4. I will click on open with code to open this folder in our vscode. After doing this, I will do the same thing that we always do. Index.html, main.css, style.css and script.js. We usually make these three files. If I write css, I will write here. If I write script, I will write here. But for now, I will just write the exclamation mark here and write it in this way. My bookmarks. Okay, so we are going to make a bookmark website. I will write the code here. So you must have seen the titles like this. Now I will write H1. What happens with H1? You can use H1 to add heading to your web page. We have talked about basic structure. We said that this is HTML page. HTML lang is equal to en, lang is an attribute and its value is en. This page's content is in English. It tells this search engine. Or if anyone is taking this web page link, he will know that this web page is in English. He can parse this web page according to that. The browser will also know that your web page is in English. Now here is the head in which the metadata, title, page, css is linked. All these things are information. The main content is in the body. Now there is a tag to add heading in the body, which is called H1. And I am going to write my bookmarks in it. So if I write my bookmarks here, we will write this H1 tag. And if I want to do it live here, I will click here and then I will open it in the browser. Now look at this, it is showing my bookmarks like this. Now why should we always use H1? Why didn't I write my bookmarks directly? Because I am telling the browser that this is my heading and this is my first level heading. Now suppose I want to keep two types of bookmarks in my bookmarks. One is the main bookmarks and one is the secondary bookmarks. So I will use H2, that is the heading of the second level. So if you have used Microsoft Word, you will know what H1 and H2 are. But if you don't know, I will tell you that H1 is your main level heading. And the other level heading is from H2. Suppose I say main bookmarks and secondary bookmarks. Suppose I do something like this. And here I will press Alt, Shift and down arrow. I will do the work. Why don't I turn on the screencast mode? So what I did here is, Alt, Shift and down arrow are replicated. This is the shortcut for VS Code. I would like to tell you another shortcut for VS Code. If you press Alt in your keyboard and then wherever you click, it will become a cursor. Suppose I click outside, it will become a cursor. But by pressing Alt, if I click somewhere else, it will become a cursor. Suppose I want to do the bookmarks with the help of the code. So my bookmarks dash code with the help of the code. I can write something like this. How did I do this? I clicked here and then pressed Alt. And wherever I click, I will get multiple cursor. Then whatever I type, it will come in multiple cursor. Wherever there are cursor, whatever I type, it will be visible. Isn't it fun? Like this. So I will remove it like this. And you will see that it will be updated. So this is my main heading. This is my H2. Similarly, we have H6 heading with H1 H2. Suppose you gave a main heading. After the main heading, you gave a secondary heading. Then after that, you had to give some heading in it. And so on. You had to give a lot of subheadings. Then you can give H6 heading. H6 is more than enough. Html has given up to 6 headings. You will never need H7. If you talk in practical life. And if you read it, you can use H6 repeatedly. Because it is so small after H1. That H6 will become very small. So it will not be so small. Now what I will do here? I will stop Alt Shift down. I will replicate it. And I will click here. I will press Alt. I am telling you all these shortcuts so that your productivity increases. Now I have put two cursor here and here. I will press backspace and H3. Then I will click here. I will press Alt. I will click here. I will press H4. Okay. And I will click here. I will click here. I will click H5. Okay. After that I will click here. I will click here. I will click H6 here. So it is H6. Now what I will do? I will write here using H1 so that you know. I will write using here at least. I will press space. I will write using. I will write H. And here I have left my work. Click here. Two, three, four, five and six. And you see something like this. So you know that H1 is like this. H2 is like this. H3 is so small. H4 is so small. H5 is so small. H6 is so small. And what will happen if it is smaller than H6? This will be over in a while. So H6 is more than enough. So I will show you a practical demonstration of this. For example, this is my HTML tutorial. So here I have given the main heading. HTML introduction. After this I have given the word as HTML. Then I have given the features of HTML. I have given this from H1. I have given this from H2. After that I have given something in H2. So I have given something from H3. There is something in it too. Like here Y the term hypertext and markup language was. This is heading 2. What is the main heading page? HTML introduction. After this, this is sub-heading. I had to give an exercise in this too. So I used H3 in it too. Then I came back to H2. Because it was in it. So H1, H3, H4, H5, H6 are used to build the hierarchy. Okay. I hope you understood. Many people are commenting. You are starting very slowly. So we know. So I am making this course as a beginner course. When I tell you about HTML, then you will say yes. It is very easy. Then I will tell you a little bit of the CSS. You will say yes. This also comes. Then I will say JavaScript. Yes, okay. Give me a little bit. Then I will say bootstrap. Then you will say yes. This also comes. There is some problem. Then I will say react. Now people are saying what is happening? Then take note of the CSS. Okay. Then after that I will take the things. I will learn the MongoDB MySQL. Then after that, I will go up the level of the things. I had told you, we will raise the bar. Like anything. This is what I meant. So when we will do the react. When I will make projects there. When we will do dangerous things. Then I will ask for their comments. Like what is the level? Okay. So don't talk about the level. The level is going to rise. By doing very well. So these are our headings. 6 headings that I would like to keep like this. Now if we want to write a paragraph. Then you can use the P tag. P enter. This paragraph will come. Now I will tell you a shortcut trick. If you want to bring dummy paragraph in the MET through VS code. Then what will you do? You will write here. Suppose I have written Lorem23. And here look. MET abbreviation came. This is Lorem23. It will give me 23 words. Something like this. You can write words here with a view. Then you won't get horizontal stroll bar. So wrap this view. Now here you see. Lorem. Epsom. Dollar. Sit. This is a dummy text here. Why do we want dummy text sometimes? Because we are making templates. And we don't fill that template with anything. Suppose you are making a website. Which looks like OEO rooms. Okay. Now here OEO become a member. OEO for business. All this I don't have to write here. I have only written Lorem from here. Okay. Now I have to write something here. So I know Lorem here. I write 7 words. So I will enter Lorem 7. Then I will give it to OEO. They will do it as they want. Okay. So here you use it to fill the place holder. Okay. My plan is that we will make the clones of popular websites. So that you will know how things work. This is also a very popular website. You have used their services. Do tell me in the comment section. Now we will see other things. Like here there is a paragraph. How to style it. And all these things are done through CSS. Now in the paragraph. Look here. When I wrote Lorem 23, there are so many texts. Now I will enter P. If I write Lorem 10 here. Then there will be only 10 words. Okay. And if I write Lorem 100 if I want. If my page will be filled too much. Then I can do that too. So this Lorem value trick is very good. You will enjoy it. And whenever we make a clone of popular websites. I will make a clone of Amazon.in. Okay. I make a clone of Amazon.in. So here I have to write something. Okay. Now I can't see much text here. Suppose I have to write 3 words here. So I will write Lorem 3. I won't think about makeup products. I will write Lorem 4 or Lorem 3. I will write Lorem 2. And I will make a template and ready it. And then whatever is there. It will come in my database. And I can get it in text in a very different way. Many people asked me. Will this course be ready? The answer is yes. This course is going to be ready. Absolutely. I will make you people. That you will be able to do the actual industry level jobs. Through this course learning. Now let's talk about what are the attributes in HTML. These are the attributes in HTML. Like I used HTML tag. Lang is equal to en. Lang is an attribute. We didn't use any attribute in the body. We didn't use any attribute in H1. We didn't use any attribute in P. But I can use a style attribute in P. Which is called inline CSS. If I red the background color here. Like this. The background color will get red. It is called inline CSS. Through style attribute. So style is equal to if you add CSS. First we had to add CSS here. But if you add style is equal to. So you will get this background red here. Let me show you. You got this red red background. I will teal it. Or I will do this. Thistle. This color is looking good. So I can also add style inline. But when you make an industry level website. We use inline styles very less. Because the sustainability decreases. Reusability decreases. So we want to shift small bundles on the browser. And our website is more optimized. That's why we avoid all these things. But inline CSS has a style tag. But here style is an attribute. P is a tag. P tag is an attribute style. Through which we can style this element. We will also have to talk about many other attributes. Attributes basically give an enhanced functionality to an element. Like this paragraph. We gave a style. Which was background color. Thistle. To give this background color. We used style attribute. Similarly, to give properties. We used an attribute to any tag. To give an element to any other element. We use attributes like this. Like if we talk about link. We talked about link colon CSS. Relic attribute in link. Hrfx attribute. So what can we do with this attribute? We can apply this CSS style sheet. Like background color. I say here body first. Okay. What we want in body is background color. And don't take its tension. Don't take its tension. How is it happening? Because in CSS all this will be told. But I am telling you that I am doing hot pink. Okay. Listen to another functionality of VS code. This ninja technique will be useful. Over here. And here you can choose the color of the object. Around it. Like this. I will leave it. And do like this. So you see here. The background color of my body is like this. How did you like it? Ninja technique. Write in the comment. Ninja technique is very different. Okay. Now we are back in index.html. I can remove it if I want. If I comment it, then this style sheet will not be there. Which is very natural. The background color was coming from this style sheet. It was removed. This background color was coming from inline CSS. So it didn't remove. Which is very natural. Okay. It is very normal. Here I had settled this style is equal to background color. Because of which its background color was visible. Now we are going to make a bookmark. A bookmark manager is going to make it. BookmarkManager.html. And I am making it for a different file. Because here I have told you different headings. I am going to make a useful bookmark manager. I will write here. BookmarkManager.html. Now you might ask why you are making this bookmark manager in Chrome. This is made by our hands. This will be our child. We have made it. So you will get a different value for it. Because you made this yourself. Someone made a software. You bought it. You made a software yourself. So the software you made yourself is different. Okay. Now you can see here. BookmarkManager code was written. I will write H1 here and write MyBookmarks. Okay. I will write MyBookmarks. Now I will write H2 here. I will write Primary Bookmarks. And after that I will write secondary bookmarks from H2. Okay. In fact, if I put all shift buttons here. And I will write secondary bookmarks here. So what will happen? I can write secondary bookmarks here. Now what I will do? I will write Google in a paragraph. Or I will write Google like this. Okay. We will write it from the list. But in the coming videos, I will tell you. How to use the list. For now, you can understand. Google. Suppose I write it here. Open Google. And what will I do here? I will use Anchor Tag. So as I enter A, one of A's mandatory attribute is Href. Href means that you click it and go to which link. So I will write Href is equal to https://www.google.com. So it will go to this address whenever you click on Open Google. And I will cut the Open Google here. That is, the content of the stack will be like this. And here you can see A Href is equal to this or Open Google. It is called Anchor Tag. Which helps us to make links. You must have seen many such links. Now you see here. As soon as I go to bookmarkmanager.html, you can see here that you can see all the bookmarks. You can see Open Google. Now I will click on it. Then Google will open. You can see. Now one thing you noticed. When I did not click on it, then its color was blue. Now I visited it. Then its color changed. So its color changes when you visit it. That is, it has been converted into a visited link. I am aware that I have visited it. Now I will tell you one more thing. If we want to open it in a new tab. Like I am clicking on it, it is opening in the same tab. If you want to open it in a new tab, then you have two ways. Either you can click on the wheel of your mouse. I will tell you one other way. If you want to open a new tab, then you can use an attribute. You can write here Target is equal to And VS Code gives you suggestions. So I wrote it by hitting two enter. It is written in the notepad. It is written in some other cheap editor. So what would have happened to you? Means it is cheap according to the quality. Free VS Code is also there. But if you use a cheap editor according to the quality, then Target is equal to You have to type it completely. It gets a little painful. But if you write it in any way, and what will happen now? Now I will click on it. I am clicking. I am not clicking on the mouse wheel. I am clicking. I will click on it. I will click on the mouse wheel. Then it will open in the same tab. So I can open it like this. Now I have written a very simple open Google. If you want, then you can put your favorite website. You can put whatever website you like. You can put good websites. Friends, now I will write open facebook. And here you see www.facebook.com And I will write here kora.com And codewitery.com And after that we will put here Let me put it on which website? Hmm, youtube.com Let's see if it came here or not. You see here, it is coming in one line. Okay. If you want it not to come in one line, then what will you do? You will put it in your own paragraph. This is a very dirty way. I am calling it dirty way. I will tell you in advance. But you close it in a paragraph. If you want. And I will press shift. I will press the right arrow. I will press control X. Then I will press the end. All the cursors will go to the end. Because if you press the end on one cursor, then they go to the end. And then I will also press control. Now I have used this shortcut. And many of you will be like this. Yes, what did you do? If you are a beginner. But I simply used the functionality of VS code. The functionality of multiple cursors. I pressed all the other multiple cursors. And after that I used it. This is not a good idea. We use the paragraphs. We never make a list. We make a list. But because we have not read the list, then we are using the paragraph. But this will do our job. This will look like this. And the ones we did not visit, look, they are blue. We visited Facebook. Its color is also purple. We visited Kora. Its color is also purple. So now this is your primary bookmarks. What are your secondary bookmarks? We will put two secondary bookmarks. The secondary bookmarks are what you visit sometimes. Follow wikipedia.com. wikipedia.com has come here. And believe me, stackoverflow.com. We will write the spelling correctly. Stack overflow. Let's capitalize the stack overflow. And now look here, there are secondary bookmarks. Your Wikipedia and Stack overflow has come. So this is your bookmark manager. And you can make this bookmark manager even better. We will learn CSS styling ahead. So if you see this as the next one, don't worry. Don't say that it looks like a very bad next one. Don't worry about it. Because we will do styling and designing in the coming time. We will talk about all that. For now, your bookmark looks like this. Bookmark manager code with a R is your title. And I will write it in H1. So both will be the same. Our title and H1. That is, our title will be the same. And my bookmarks will be written here as well. So you can make a bookmark manager like this. You can actually use it. Now if you save it like this, like my bookmark manager.html, you can copy it and put it on your desktop if you want. Whenever you want to open a website, you can just double click it. If you think that you have to open it from VS code, then what you have to do is right click it, open with it. Choose another app. And then after that, you have to choose Google Chrome. Always do it. So like I will choose Google Chrome. And I will always do it. So whenever I will double click it, it will open only with Google Chrome. So this was our bookmark manager. I hope you liked it. Now I have a request from you. Today our 4 videos are completed. So if you like the course, I want you to share it with your friends and groups. I know very few people will share it. But if you do, then I have a lot of courage. And I will try to bring more courses like this. Many people are shocked and saying, how is this course free? What is the benefit of the app? How will you earn? I will find other ways to make more money. But the thing is, I am going to mark this course as the best course of web development. With everything. I will put everything in it. And I will teach you more with less time. Many of the companies were upset with me. They said, let's launch it on our platform. I won't take the name. But many companies are upset. They said, let's launch it as a paid course. Why are you doing this? You will regret your decision. But hopefully I won't regret my decision. To make this course free. I will earn money in other ways. And I will teach you in this course how you can earn more money through web development. With that said, I will put the link in the description. The source code of this course. Otherwise, you can take it from this repository. That's all for now. Thank you so much for watching this video. And I will see you next time."
+}

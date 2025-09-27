@@ -1,0 +1,1993 @@
+{
+    "chunks": [
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 0.0,
+            "end": 3.72,
+            "text": " What's up guys, you are back in the Sigma Web Development course."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 3.72,
+            "end": 7.3,
+            "text": " I'm really very happy that you guys have given so much love to this course."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 7.3,
+            "end": 9.38,
+            "text": " Like this course with high energy."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 9.38,
+            "end": 13.1,
+            "text": " Because for this Sigma free course, Sigma Charts is the best."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 13.1,
+            "end": 17.6,
+            "text": " In today's video, I will explain you guys how to make a basic website look like."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 17.6,
+            "end": 22.1,
+            "text": " Along with that, I will tell you guys a mobile trick that will help you to know"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 22.1,
+            "end": 25.76,
+            "text": " how you can preview your websites in your phone."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 25.76,
+            "end": 30.560000000000002,
+            "text": " You guys have a request that you guys write to me in the comment section and tell me if you have HTML or not."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 30.560000000000002,
+            "end": 32.64,
+            "text": " That will help me structure this course better."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 32.64,
+            "end": 35.46,
+            "text": " In this video, I will tell you guys about ChatGbD."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 35.46,
+            "end": 38.400000000000006,
+            "text": " Because there are a lot of things going on about ChatGbD."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 38.400000000000006,
+            "end": 41.0,
+            "text": " In the upcoming videos, I will also give you quizzes."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 41.0,
+            "end": 44.34,
+            "text": " So, be very careful and learn all the concepts."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 44.34,
+            "end": 45.84,
+            "text": " Let's go in the computer screen."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 45.84,
+            "end": 47.34,
+            "text": " Let's roll the info."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 55.839999999999996,
+            "end": 57.839999999999996,
+            "text": " So guys, I have come to my computer screen."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 57.839999999999996,
+            "end": 64.53999999999999,
+            "text": " And now we will talk about how to create a basic website for opening, closing, and structure."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 64.53999999999999,
+            "end": 68.0,
+            "text": " In this folder, I will create a folder named Video3."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 68.0,
+            "end": 73.75999999999999,
+            "text": " I will click on the new folder, Video3 and in Video3, I will shift right click and open with code."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 73.75999999999999,
+            "end": 77.6,
+            "text": " And here you can see that my theme is blue."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 77.6,
+            "end": 79.75999999999999,
+            "text": " And a lot of people have said that blue is not good."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 79.75999999999999,
+            "end": 82.14,
+            "text": " Look, the theme is your choice."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 82.14,
+            "end": 84.14,
+            "text": " If you want to change the color theme,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 84.22,
+            "end": 86.72,
+            "text": " you can change your color theme."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 86.72,
+            "end": 88.72,
+            "text": " I want to use the dark one of GitHub."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 88.72,
+            "end": 89.72,
+            "text": " I can use the dark one of GitHub."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 89.72,
+            "end": 90.72,
+            "text": " It is your choice."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 90.72,
+            "end": 94.02,
+            "text": " To create a new file, I will add index.html."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 94.02,
+            "end": 97.92,
+            "text": " We had already talked about writing the title of the page,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 97.92,
+            "end": 102.44,
+            "text": " writing the content here, and then using the link tag,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 102.44,
+            "end": 106.42,
+            "text": " using the emit, I can link style.css."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 106.42,
+            "end": 109.52,
+            "text": " I am doing it so fast because I have already talked about it in the previous video."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 109.6,
+            "end": 112.82,
+            "text": " And here, if I write script.js here,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 112.82,
+            "end": 115.32,
+            "text": " and here I write, let us say alert, hello."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 115.32,
+            "end": 119.46,
+            "text": " So I will not tell you again that if I put a script tag here,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 119.46,
+            "end": 121.82,
+            "text": " just before the body, and after that,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 121.82,
+            "end": 125.6,
+            "text": " I put script colon src here, and script.js here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 125.6,
+            "end": 128.51999999999998,
+            "text": " And then here, by clicking here and opening with browser,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 128.51999999999998,
+            "end": 129.7,
+            "text": " then this will come hello."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 129.7,
+            "end": 132.6,
+            "text": " And here, if I red the body background, then it will be red."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 132.6,
+            "end": 136.3,
+            "text": " I will not tell you all this, because I have already told you all this."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 136.68,
+            "end": 138.48000000000002,
+            "text": " I will tell you all this now,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 138.48000000000002,
+            "end": 140.48000000000002,
+            "text": " what does this structure mean?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 140.48000000000002,
+            "end": 141.78,
+            "text": " Why did it write so big?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 141.78,
+            "end": 146.08,
+            "text": " This is a doubt for a beginner, that we cannot write the title and content directly."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 146.08,
+            "end": 148.08,
+            "text": " What is the need to write so much?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 148.08,
+            "end": 150.58,
+            "text": " I will tell you this, what is the need to write so much?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 150.58,
+            "end": 155.28,
+            "text": " I will reload it, see here the content that came, and it became red here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 155.28,
+            "end": 158.0,
+            "text": " Now here you saw that I needed to reload the page,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 158.0,
+            "end": 160.78,
+            "text": " you must have thought why do people need to reload the questions,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 160.78,
+            "end": 162.98000000000002,
+            "text": " when they already reloaded this live."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 162.98000000000002,
+            "end": 164.58,
+            "text": " So see, I changed the CSS file."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 164.66000000000003,
+            "end": 166.18,
+            "text": " When I change the CSS file,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 166.18,
+            "end": 168.18,
+            "text": " at times we need to reload it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 168.18,
+            "end": 169.68,
+            "text": " If you are using HTML file,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 169.68,
+            "end": 174.46,
+            "text": " I am changing, you don't need to reload the changes of HTML file like this."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 174.46,
+            "end": 178.72000000000003,
+            "text": " Now here, what I will do is, I will come back and explain it to you."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 178.72000000000003,
+            "end": 181.76000000000002,
+            "text": " This is a basic structure of any HTML website."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 181.76000000000002,
+            "end": 182.98000000000002,
+            "text": " First we write,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 182.98000000000002,
+            "end": 185.68,
+            "text": " doc type HTML, then we write HTML tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 185.68,
+            "end": 188.48000000000002,
+            "text": " Now see this is the opening tag of HTML tag, and here is the closing tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 188.48000000000002,
+            "end": 190.88000000000002,
+            "text": " This is the opening tag of the body, and here is the closing tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 190.88000000000002,
+            "end": 193.38000000000002,
+            "text": " Here is the opening tag of the head, and here is the closing tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 193.38,
+            "end": 195.88,
+            "text": " The problem in this is the content of the head."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 195.88,
+            "end": 198.07999999999998,
+            "text": " What is the problem in HTML?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 198.07999999999998,
+            "end": 199.28,
+            "text": " It is the content of HTML."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 199.28,
+            "end": 202.68,
+            "text": " According to that, the title of the content is the content of the title."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 202.68,
+            "end": 204.68,
+            "text": " Now what is the content of the meta?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 204.68,
+            "end": 207.18,
+            "text": " Meta is a self-closing tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 207.18,
+            "end": 209.68,
+            "text": " There are two types of tags in HTML, one is self-closing tag,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 209.68,
+            "end": 211.07999999999998,
+            "text": " and one is pair tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 211.07999999999998,
+            "end": 212.28,
+            "text": " What is pair tag?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 212.28,
+            "end": 214.78,
+            "text": " That your opening tag is a closing tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 214.78,
+            "end": 216.88,
+            "text": " So this is the basic structure of the HTML website."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 216.88,
+            "end": 219.07999999999998,
+            "text": " Now here you saw that the background is red."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 219.07999999999998,
+            "end": 220.78,
+            "text": " Whose background is this?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 220.78,
+            "end": 222.28,
+            "text": " This is the background of CSS."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 222.28,
+            "end": 226.18,
+            "text": " If I remove the CSS from here, and say that I will remove it from here quickly,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 226.18,
+            "end": 227.78,
+            "text": " what will I say from CSS?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 227.78,
+            "end": 229.28,
+            "text": " Remove it quickly."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 229.28,
+            "end": 231.48,
+            "text": " And as soon as I say remove it from here,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 231.48,
+            "end": 233.68,
+            "text": " it will have to be removed from here, I will reload the page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 233.68,
+            "end": 235.48,
+            "text": " You can see that it has been removed here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 235.48,
+            "end": 237.68,
+            "text": " Similarly, I can say from JavaScript,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 237.68,
+            "end": 239.28,
+            "text": " remove it quickly."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 239.28,
+            "end": 241.48,
+            "text": " You see, I said from here, then the alert will also be closed."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 241.48,
+            "end": 244.78,
+            "text": " Okay, so you see, I will reload it now, then the alert will also be closed."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 244.78,
+            "end": 249.18,
+            "text": " So in this HTML content, I added CSS and JavaScript."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 249.28,
+            "end": 252.88,
+            "text": " This additionally, we used the CSS and JavaScript functionalities"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 252.88,
+            "end": 255.58,
+            "text": " to link this HTML page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 255.58,
+            "end": 257.58,
+            "text": " Now I already told you about the title tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 257.58,
+            "end": 259.98,
+            "text": " This is used to set the title of the page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 259.98,
+            "end": 263.18,
+            "text": " Now, you just have to give the purpose of the title here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 263.18,
+            "end": 266.38,
+            "text": " The search engines that are used,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 266.38,
+            "end": 269.38,
+            "text": " that is, if you will write here,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 269.38,
+            "end": 271.78000000000003,
+            "text": " code with Harry HTML,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 271.78000000000003,
+            "end": 273.98,
+            "text": " then the code with Harry's HTML introduction,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 273.98,
+            "end": 276.68,
+            "text": " HTML working, all the titles I have put on the page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 276.68,
+            "end": 279.88,
+            "text": " You see, here, the HTML introduction is the title of the page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 279.88,
+            "end": 284.68,
+            "text": " So these titles are used by the search engines and parsed."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 284.68,
+            "end": 286.68,
+            "text": " Now I will change the page here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 286.68,
+            "end": 288.88,
+            "text": " Here, HTML is working, its title."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 288.88,
+            "end": 290.38,
+            "text": " Now I will change the page again."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 290.38,
+            "end": 292.68,
+            "text": " You see, here, the title of the HTML installation is done."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 292.68,
+            "end": 294.88,
+            "text": " So the titles keep changing."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 294.88,
+            "end": 296.88,
+            "text": " Along with that, as I will change it,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 296.88,
+            "end": 298.68,
+            "text": " it will keep changing,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 298.68,
+            "end": 299.88,
+            "text": " as you can see."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 299.88,
+            "end": 303.68,
+            "text": " Okay, so the title of the HTML pages"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 303.68,
+            "end": 305.68,
+            "text": " doesn't just mean that you can see this here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 305.68,
+            "end": 307.48,
+            "text": " These are also very useful in SEO."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 307.48,
+            "end": 310.48,
+            "text": " And they tell you what is the content of the page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 310.48,
+            "end": 312.98,
+            "text": " So they describe the content of the page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 312.98,
+            "end": 315.28000000000003,
+            "text": " As I am getting to know here, what is the HTML execution?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 315.28000000000003,
+            "end": 316.68,
+            "text": " The meaning of HTML execution is that"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 316.68,
+            "end": 317.88,
+            "text": " how is HTML executed?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 317.88,
+            "end": 319.28000000000003,
+            "text": " I am being told about this page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 319.28000000000003,
+            "end": 321.88,
+            "text": " So changing the title of the page is a very good SEO practice."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 321.88,
+            "end": 323.88,
+            "text": " So from any framework, we will make a website,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 323.88,
+            "end": 325.48,
+            "text": " we will keep changing the title of the page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 325.48,
+            "end": 326.78000000000003,
+            "text": " Now here, the head section,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 326.78000000000003,
+            "end": 328.98,
+            "text": " the metadata of the page is in the head section."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 328.98,
+            "end": 330.28000000000003,
+            "text": " Like the title is done."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 330.28000000000003,
+            "end": 333.48,
+            "text": " And which script do you want to link with,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 333.48,
+            "end": 334.28000000000003,
+            "text": " that is done."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 334.28,
+            "end": 336.47999999999996,
+            "text": " Along with that, there are other meta tags"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 336.47999999999996,
+            "end": 338.28,
+            "text": " that I will tell you about later."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 338.28,
+            "end": 340.28,
+            "text": " Meta tags basically means"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 340.28,
+            "end": 342.28,
+            "text": " how is the HTML document?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 342.28,
+            "end": 343.47999999999996,
+            "text": " It is told about it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 343.47999999999996,
+            "end": 344.28,
+            "text": " Keywords are added,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 344.28,
+            "end": 345.47999999999996,
+            "text": " descriptions are added."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 345.47999999999996,
+            "end": 349.47999999999996,
+            "text": " Meta description is a very important keyword for SEO."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 349.47999999999996,
+            "end": 351.97999999999996,
+            "text": " That is, what page are you writing about here?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 351.97999999999996,
+            "end": 353.28,
+            "text": " If you go to my website,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 353.28,
+            "end": 355.67999999999995,
+            "text": " you will find the view page source here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 355.67999999999995,
+            "end": 356.67999999999995,
+            "text": " That is,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 356.67999999999995,
+            "end": 358.28,
+            "text": " meta description tag is attached."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 358.28,
+            "end": 359.28,
+            "text": " This is a compressed HTML,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 359.28,
+            "end": 360.47999999999996,
+            "text": " so don't get confused with it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 360.47999999999996,
+            "end": 362.88,
+            "text": " But you can see here that it is meta description tag,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 362.88,
+            "end": 364.48,
+            "text": " which describes the page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 364.48,
+            "end": 365.68,
+            "text": " If we talk about Google,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 365.68,
+            "end": 367.68,
+            "text": " then meta description shows Google here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 367.68,
+            "end": 369.48,
+            "text": " I want to show you that"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 369.48,
+            "end": 371.28,
+            "text": " doc type, HTML,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 371.28,
+            "end": 372.88,
+            "text": " what is in the head section?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 372.88,
+            "end": 374.48,
+            "text": " That the meta tags of the page,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 374.48,
+            "end": 376.28,
+            "text": " title tags, script tags,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 376.28,
+            "end": 377.88,
+            "text": " link tags are also there."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 377.88,
+            "end": 380.68,
+            "text": " So the script tag that you can add to the body,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 380.68,
+            "end": 381.68,
+            "text": " you can also add it to the top."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 381.68,
+            "end": 384.68,
+            "text": " And what difference will we talk about in the course?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 384.68,
+            "end": 385.88,
+            "text": " But you can see here,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 385.88,
+            "end": 388.68,
+            "text": " I used the link and added CSS again."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 388.68,
+            "end": 391.08,
+            "text": " Then the body is the main content of the website,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 391.08,
+            "end": 392.78,
+            "text": " which shows you on this page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 392.78,
+            "end": 394.78,
+            "text": " So what you will see on this page,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 394.78,
+            "end": 395.78,
+            "text": " will be the body."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 395.78,
+            "end": 397.78,
+            "text": " Whatever you put in the body,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 397.78,
+            "end": 398.78,
+            "text": " it will show you here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 398.78,
+            "end": 400.78,
+            "text": " And whatever script you put,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 400.78,
+            "end": 401.78,
+            "text": " it will be executed."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 401.78,
+            "end": 402.78,
+            "text": " Now by putting a script here,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 402.78,
+            "end": 404.78,
+            "text": " and by putting a script in the head,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 404.78,
+            "end": 405.78,
+            "text": " what will happen?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 405.78,
+            "end": 407.78,
+            "text": " I will tell you in the course later."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 407.78,
+            "end": 410.78,
+            "text": " But this is a basic structure of the HTML website."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 410.78,
+            "end": 411.78,
+            "text": " Lang is equal to en,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 411.78,
+            "end": 412.78,
+            "text": " it is an attribute."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 412.78,
+            "end": 413.78,
+            "text": " It is an attribute with any tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 413.78,
+            "end": 415.78,
+            "text": " Lang is equal to en,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 415.78,
+            "end": 417.78,
+            "text": " so it is an attribute of which value is en."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 417.78,
+            "end": 419.78,
+            "text": " So these key value pairs are used,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 419.78,
+            "end": 421.78,
+            "text": " which are told about this tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 421.78,
+            "end": 424.78,
+            "text": " Like the name is equal to description in the meta tag."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 424.78,
+            "end": 426.78,
+            "text": " So the name is equal to description is an attribute."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 426.78,
+            "end": 428.78,
+            "text": " And if you hover in the VS code,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 428.78,
+            "end": 430.78,
+            "text": " then you will know many things about it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 430.78,
+            "end": 431.78,
+            "text": " I have hovered on the name,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 431.78,
+            "end": 433.78,
+            "text": " so it is telling you about this attribute."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 433.78,
+            "end": 435.78,
+            "text": " Why, what, how, how it is used."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 435.78,
+            "end": 438.78,
+            "text": " Now most of the content that is in the body,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 438.78,
+            "end": 440.78,
+            "text": " mostly the HTML raw, you will copy it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 440.78,
+            "end": 443.78,
+            "text": " Mostly code with any.com like the website."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 443.78,
+            "end": 445.78,
+            "text": " You will copy the source code here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 445.78,
+            "end": 447.78,
+            "text": " If I talk about forms,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 447.78,
+            "end": 450.78,
+            "text": " then you will copy it in the HTML forms page."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 450.78,
+            "end": 452.78,
+            "text": " And you will start making your forms and modify them."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 452.78,
+            "end": 455.78,
+            "text": " So copying is very important in my opinion."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 455.78,
+            "end": 457.78,
+            "text": " As a senior developer, you should know"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 457.78,
+            "end": 459.78,
+            "text": " where to copy and when to copy."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 459.78,
+            "end": 461.78,
+            "text": " And I am not saying it is for the sake of the environment."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 461.78,
+            "end": 463.78,
+            "text": " I am not saying it is for the environment."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 463.78,
+            "end": 464.78,
+            "text": " This thing will always be the same."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 464.78,
+            "end": 466.78,
+            "text": " You can type it or copy paste it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 466.78,
+            "end": 468.78,
+            "text": " Obviously you will prefer to copy paste it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 468.78,
+            "end": 470.78,
+            "text": " Because this change is not going to happen."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 470.78,
+            "end": 471.78,
+            "text": " The form will remain the same."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 471.78,
+            "end": 473.78,
+            "text": " And if you copy paste it,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 473.78,
+            "end": 474.78,
+            "text": " then your time will be saved."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 474.78,
+            "end": 476.78,
+            "text": " Then innovation will put your mind there,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 476.78,
+            "end": 477.78,
+            "text": " which can't be copied."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 477.78,
+            "end": 479.78,
+            "text": " So you can understand it as a Sigma rule."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 479.78,
+            "end": 482.78,
+            "text": " That you will copy paste that thing,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 482.78,
+            "end": 484.78,
+            "text": " which has to be copied."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 484.78,
+            "end": 486.78,
+            "text": " And where you have to put your mind,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 486.78,
+            "end": 487.78,
+            "text": " it can't be copied."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 487.78,
+            "end": 489.78,
+            "text": " So you will save your time and put your mind there."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 491.78,
+            "end": 494.78,
+            "text": " The most important part of being a senior software developer"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 494.78,
+            "end": 496.78,
+            "text": " is to where to copy paste from."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 496.78,
+            "end": 498.78,
+            "text": " Which stack overflow question to copy paste from."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 498.78,
+            "end": 501.78,
+            "text": " And how to paste it from where copyright code with daddy"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 501.78,
+            "end": 504.78,
+            "text": " 2024, 2026, whatever you understand."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 504.78,
+            "end": 506.78,
+            "text": " This is my copyright statement."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 506.78,
+            "end": 508.78,
+            "text": " But this statement is very bad."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 508.78,
+            "end": 510.78,
+            "text": " Now I will tell you about a technique"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 510.78,
+            "end": 512.78,
+            "text": " that you can see in this mobile."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 512.78,
+            "end": 514.78,
+            "text": " Whatever we develop here,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 514.78,
+            "end": 516.78,
+            "text": " you will be able to see in this mobile."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 516.78,
+            "end": 517.78,
+            "text": " Now listen carefully from the steps."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 517.78,
+            "end": 519.78,
+            "text": " Right click, open the terminal."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 519.78,
+            "end": 520.78,
+            "text": " And write IP config."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 520.78,
+            "end": 521.78,
+            "text": " If you are in the old version,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 521.78,
+            "end": 523.78,
+            "text": " then you can open command prompt or power shell."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 523.78,
+            "end": 525.78,
+            "text": " When you enter the IP config,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 525.78,
+            "end": 527.78,
+            "text": " you will see IPv4 address here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 527.78,
+            "end": 528.78,
+            "text": " You will get to see it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 528.78,
+            "end": 530.78,
+            "text": " 192.168.1.199."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 530.78,
+            "end": 534.78,
+            "text": " Now I will copy this IP address that we got here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 534.78,
+            "end": 536.78,
+            "text": " So I will copy this IPv4 address."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 536.78,
+            "end": 538.78,
+            "text": " And I will write in my settings"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 538.78,
+            "end": 540.78,
+            "text": " live preview."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 540.78,
+            "end": 542.78,
+            "text": " The local IP host address to host your files on"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 542.78,
+            "end": 543.78,
+            "text": " is written here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 543.78,
+            "end": 546.78,
+            "text": " I will write my IP address on this place."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 546.78,
+            "end": 547.78,
+            "text": " And after doing this,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 547.78,
+            "end": 549.78,
+            "text": " I will restart my VS code."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 549.78,
+            "end": 551.78,
+            "text": " You will have to ensure one more thing."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 551.78,
+            "end": 553.78,
+            "text": " That you go to your Wi-Fi settings"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 553.78,
+            "end": 556.78,
+            "text": " and do your network private network."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 556.78,
+            "end": 557.78,
+            "text": " Public network should not be there."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 557.78,
+            "end": 558.78,
+            "text": " Private network should be there."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 558.78,
+            "end": 560.78,
+            "text": " Network and internet Wi-Fi."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 560.78,
+            "end": 561.78,
+            "text": " Whatever Wi-Fi you are connected to,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 561.78,
+            "end": 562.78,
+            "text": " you can do it private network."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 562.78,
+            "end": 565.78,
+            "text": " And now you will do the show preview by writing."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 565.78,
+            "end": 568.78,
+            "text": " You will get to see your IP address here."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 568.78,
+            "end": 571.78,
+            "text": " I can use this on my phone too."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 571.78,
+            "end": 573.78,
+            "text": " So I will put this IP address here quickly."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 573.78,
+            "end": 577.78,
+            "text": " So I put 192.168.1.199."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 577.78,
+            "end": 579.78,
+            "text": " You can also get your 3000."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 579.78,
+            "end": 581.78,
+            "text": " You can put whatever you have in your port."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 581.78,
+            "end": 582.78,
+            "text": " And look here,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 582.78,
+            "end": 585.78,
+            "text": " my website is previewed in mobile."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 585.78,
+            "end": 589.78,
+            "text": " This trick is very useful when we want to preview in mobile."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 589.78,
+            "end": 592.78,
+            "text": " Because nowadays, most of the websites are seen on phones."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 592.78,
+            "end": 598.78,
+            "text": " So we want our phone users to be able to enjoy our website."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 598.78,
+            "end": 600.78,
+            "text": " And we are developing in the computer."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 600.78,
+            "end": 601.78,
+            "text": " So that testing will be done."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 601.78,
+            "end": 604.78,
+            "text": " If you have not come to the first video and put a review,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 604.78,
+            "end": 606.78,
+            "text": " I will request you to come to the first video"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 606.78,
+            "end": 608.78,
+            "text": " and review your course."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 608.78,
+            "end": 610.78,
+            "text": " In the last video, I told you to review it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 610.78,
+            "end": 611.78,
+            "text": " You put an initial review."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 611.78,
+            "end": 613.78,
+            "text": " How did you feel about seeing this much code?"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 613.78,
+            "end": 614.78,
+            "text": " You write your initial review there."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 614.78,
+            "end": 616.78,
+            "text": " As soon as you write your initial review,"
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 616.78,
+            "end": 618.78,
+            "text": " people will know what is the initial review of this course."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 618.78,
+            "end": 620.78,
+            "text": " You give me 5 stars."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 620.78,
+            "end": 623.78,
+            "text": " Along with that, you must access the playlist and description."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 623.78,
+            "end": 625.78,
+            "text": " Click here to bookmark it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 625.78,
+            "end": 627.78,
+            "text": " Click on the star to bookmark it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 627.78,
+            "end": 629.78,
+            "text": " And it will start showing in your bookmarks."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 629.78,
+            "end": 632.78,
+            "text": " I have bookmarked it here at Sigma Web Development Codes."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 632.78,
+            "end": 634.78,
+            "text": " Click here to save it."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 634.78,
+            "end": 635.78,
+            "text": " Many people have accessed the playlist."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 635.78,
+            "end": 637.78,
+            "text": " So I want everyone to access this playlist."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 637.78,
+            "end": 639.78,
+            "text": " Bookmark and save this playlist."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 639.78,
+            "end": 641.78,
+            "text": " So access the playlist."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 641.78,
+            "end": 642.78,
+            "text": " Like the video."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 642.78,
+            "end": 644.78,
+            "text": " Do the same for your village and uncle."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 644.78,
+            "end": 646.78,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "02",
+            "title": "Basic Structure of an HTML Website  Sigma Web Development Course",
+            "start": 646.78,
+            "end": 648.78,
+            "text": " I will see you next time."
+        }
+    ],
+    "text": " What's up guys, you are back in the Sigma Web Development course. I'm really very happy that you guys have given so much love to this course. Like this course with high energy. Because for this Sigma free course, Sigma Charts is the best. In today's video, I will explain you guys how to make a basic website look like. Along with that, I will tell you guys a mobile trick that will help you to know how you can preview your websites in your phone. You guys have a request that you guys write to me in the comment section and tell me if you have HTML or not. That will help me structure this course better. In this video, I will tell you guys about ChatGbD. Because there are a lot of things going on about ChatGbD. In the upcoming videos, I will also give you quizzes. So, be very careful and learn all the concepts. Let's go in the computer screen. Let's roll the info. So guys, I have come to my computer screen. And now we will talk about how to create a basic website for opening, closing, and structure. In this folder, I will create a folder named Video3. I will click on the new folder, Video3 and in Video3, I will shift right click and open with code. And here you can see that my theme is blue. And a lot of people have said that blue is not good. Look, the theme is your choice. If you want to change the color theme, you can change your color theme. I want to use the dark one of GitHub. I can use the dark one of GitHub. It is your choice. To create a new file, I will add index.html. We had already talked about writing the title of the page, writing the content here, and then using the link tag, using the emit, I can link style.css. I am doing it so fast because I have already talked about it in the previous video. And here, if I write script.js here, and here I write, let us say alert, hello. So I will not tell you again that if I put a script tag here, just before the body, and after that, I put script colon src here, and script.js here. And then here, by clicking here and opening with browser, then this will come hello. And here, if I red the body background, then it will be red. I will not tell you all this, because I have already told you all this. I will tell you all this now, what does this structure mean? Why did it write so big? This is a doubt for a beginner, that we cannot write the title and content directly. What is the need to write so much? I will tell you this, what is the need to write so much? I will reload it, see here the content that came, and it became red here. Now here you saw that I needed to reload the page, you must have thought why do people need to reload the questions, when they already reloaded this live. So see, I changed the CSS file. When I change the CSS file, at times we need to reload it. If you are using HTML file, I am changing, you don't need to reload the changes of HTML file like this. Now here, what I will do is, I will come back and explain it to you. This is a basic structure of any HTML website. First we write, doc type HTML, then we write HTML tag. Now see this is the opening tag of HTML tag, and here is the closing tag. This is the opening tag of the body, and here is the closing tag. Here is the opening tag of the head, and here is the closing tag. The problem in this is the content of the head. What is the problem in HTML? It is the content of HTML. According to that, the title of the content is the content of the title. Now what is the content of the meta? Meta is a self-closing tag. There are two types of tags in HTML, one is self-closing tag, and one is pair tag. What is pair tag? That your opening tag is a closing tag. So this is the basic structure of the HTML website. Now here you saw that the background is red. Whose background is this? This is the background of CSS. If I remove the CSS from here, and say that I will remove it from here quickly, what will I say from CSS? Remove it quickly. And as soon as I say remove it from here, it will have to be removed from here, I will reload the page. You can see that it has been removed here. Similarly, I can say from JavaScript, remove it quickly. You see, I said from here, then the alert will also be closed. Okay, so you see, I will reload it now, then the alert will also be closed. So in this HTML content, I added CSS and JavaScript. This additionally, we used the CSS and JavaScript functionalities to link this HTML page. Now I already told you about the title tag. This is used to set the title of the page. Now, you just have to give the purpose of the title here. The search engines that are used, that is, if you will write here, code with Harry HTML, then the code with Harry's HTML introduction, HTML working, all the titles I have put on the page. You see, here, the HTML introduction is the title of the page. So these titles are used by the search engines and parsed. Now I will change the page here. Here, HTML is working, its title. Now I will change the page again. You see, here, the title of the HTML installation is done. So the titles keep changing. Along with that, as I will change it, it will keep changing, as you can see. Okay, so the title of the HTML pages doesn't just mean that you can see this here. These are also very useful in SEO. And they tell you what is the content of the page. So they describe the content of the page. As I am getting to know here, what is the HTML execution? The meaning of HTML execution is that how is HTML executed? I am being told about this page. So changing the title of the page is a very good SEO practice. So from any framework, we will make a website, we will keep changing the title of the page. Now here, the head section, the metadata of the page is in the head section. Like the title is done. And which script do you want to link with, that is done. Along with that, there are other meta tags that I will tell you about later. Meta tags basically means how is the HTML document? It is told about it. Keywords are added, descriptions are added. Meta description is a very important keyword for SEO. That is, what page are you writing about here? If you go to my website, you will find the view page source here. That is, meta description tag is attached. This is a compressed HTML, so don't get confused with it. But you can see here that it is meta description tag, which describes the page. If we talk about Google, then meta description shows Google here. I want to show you that doc type, HTML, what is in the head section? That the meta tags of the page, title tags, script tags, link tags are also there. So the script tag that you can add to the body, you can also add it to the top. And what difference will we talk about in the course? But you can see here, I used the link and added CSS again. Then the body is the main content of the website, which shows you on this page. So what you will see on this page, will be the body. Whatever you put in the body, it will show you here. And whatever script you put, it will be executed. Now by putting a script here, and by putting a script in the head, what will happen? I will tell you in the course later. But this is a basic structure of the HTML website. Lang is equal to en, it is an attribute. It is an attribute with any tag. Lang is equal to en, so it is an attribute of which value is en. So these key value pairs are used, which are told about this tag. Like the name is equal to description in the meta tag. So the name is equal to description is an attribute. And if you hover in the VS code, then you will know many things about it. I have hovered on the name, so it is telling you about this attribute. Why, what, how, how it is used. Now most of the content that is in the body, mostly the HTML raw, you will copy it. Mostly code with any.com like the website. You will copy the source code here. If I talk about forms, then you will copy it in the HTML forms page. And you will start making your forms and modify them. So copying is very important in my opinion. As a senior developer, you should know where to copy and when to copy. And I am not saying it is for the sake of the environment. I am not saying it is for the environment. This thing will always be the same. You can type it or copy paste it. Obviously you will prefer to copy paste it. Because this change is not going to happen. The form will remain the same. And if you copy paste it, then your time will be saved. Then innovation will put your mind there, which can't be copied. So you can understand it as a Sigma rule. That you will copy paste that thing, which has to be copied. And where you have to put your mind, it can't be copied. So you will save your time and put your mind there. The most important part of being a senior software developer is to where to copy paste from. Which stack overflow question to copy paste from. And how to paste it from where copyright code with daddy 2024, 2026, whatever you understand. This is my copyright statement. But this statement is very bad. Now I will tell you about a technique that you can see in this mobile. Whatever we develop here, you will be able to see in this mobile. Now listen carefully from the steps. Right click, open the terminal. And write IP config. If you are in the old version, then you can open command prompt or power shell. When you enter the IP config, you will see IPv4 address here. You will get to see it. 192.168.1.199. Now I will copy this IP address that we got here. So I will copy this IPv4 address. And I will write in my settings live preview. The local IP host address to host your files on is written here. I will write my IP address on this place. And after doing this, I will restart my VS code. You will have to ensure one more thing. That you go to your Wi-Fi settings and do your network private network. Public network should not be there. Private network should be there. Network and internet Wi-Fi. Whatever Wi-Fi you are connected to, you can do it private network. And now you will do the show preview by writing. You will get to see your IP address here. I can use this on my phone too. So I will put this IP address here quickly. So I put 192.168.1.199. You can also get your 3000. You can put whatever you have in your port. And look here, my website is previewed in mobile. This trick is very useful when we want to preview in mobile. Because nowadays, most of the websites are seen on phones. So we want our phone users to be able to enjoy our website. And we are developing in the computer. So that testing will be done. If you have not come to the first video and put a review, I will request you to come to the first video and review your course. In the last video, I told you to review it. You put an initial review. How did you feel about seeing this much code? You write your initial review there. As soon as you write your initial review, people will know what is the initial review of this course. You give me 5 stars. Along with that, you must access the playlist and description. Click here to bookmark it. Click on the star to bookmark it. And it will start showing in your bookmarks. I have bookmarked it here at Sigma Web Development Codes. Click here to save it. Many people have accessed the playlist. So I want everyone to access this playlist. Bookmark and save this playlist. So access the playlist. Like the video. Do the same for your village and uncle. Thank you so much for watching this video. I will see you next time."
+}
